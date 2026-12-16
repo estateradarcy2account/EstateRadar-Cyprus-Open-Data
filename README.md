@@ -1,0 +1,54 @@
+# EstateRadar Cyprus Open Data
+
+Aggregated statistics of **asking prices and asking rents** on the Cyprus property market, with sample sizes, method and limitations. Published by [EstateRadar](https://estateradar.cy/en).
+
+[Русская версия](README.ru.md)
+
+> These are asking prices, not transaction prices. Nothing here is a valuation, a forecast or investment advice.
+
+## Datasets
+
+| Dataset | Period | Reliability | Files | Canonical page |
+|---|---|---|---|---|
+| [Asking prices by city, type and construction stage](data/cyprus-asking-prices/README.md) | 7 to 16 December 2026 | medium | [CSV](data/cyprus-asking-prices/cyprus-asking-prices.csv), [JSON](data/cyprus-asking-prices/cyprus-asking-prices.json) | [Market report](https://estateradar.cy/en/market-reports) |
+| [Asking prices per m² by area](data/cyprus-area-asking-prices/README.md) | 7 to 16 December 2026 | medium | [CSV](data/cyprus-area-asking-prices/cyprus-area-asking-prices.csv), [JSON](data/cyprus-area-asking-prices/cyprus-area-asking-prices.json) | [Areas](https://estateradar.cy/en/areas) |
+| [Asking rents per m² by area](data/cyprus-area-asking-rents/README.md) | 16 December 2026 | low, larger areas medium | [CSV](data/cyprus-area-asking-rents/cyprus-area-asking-rents.csv), [JSON](data/cyprus-area-asking-rents/cyprus-area-asking-rents.json) | [Radar](https://estateradar.cy/en/radar) |
+| [New-build asking-price index](data/cyprus-new-build-price-index/README.md) | September to November 2026, closed | low | [CSV](data/cyprus-new-build-price-index/cyprus-new-build-price-index.csv), [JSON](data/cyprus-new-build-price-index/cyprus-new-build-price-index.json) | [Price index](https://estateradar.cy/en/market-reports/new-build-price-index) |
+
+[datapackage.json](datapackage.json) describes every file and column in the [Data Package](https://datapackage.org/) format.
+
+### Not published
+
+| Topic | Why |
+|---|---|
+| Rental yields | Homes for rent and homes for sale in our sample are different homes. A yield from them would be misleading |
+| Commercial property by city or type | Only one national row passes our rules, and it mixes offices, shops and other premises |
+| Transaction prices | EstateRadar does not hold them. Official figures come from the Department of Lands and Surveys, CYSTAT and the Central Bank of Cyprus |
+
+## Use it
+
+```python
+import pandas as pd
+prices = pd.read_csv("data/cyprus-asking-prices/cyprus-asking-prices.csv")
+print(prices.query("section == 'city'")[["segment", "median_asking_price_eur", "median_asking_price_eur_per_sqm", "homes"]])
+```
+
+An empty cell means **unknown or not applicable**. It never means zero.
+
+## Documentation
+
+- [Methodology](docs/METHODOLOGY.md): how the figures are made and what "reliability" means
+- [Data dictionary](docs/DATA_DICTIONARY.md): every column
+- [AI instructions](docs/AI_INSTRUCTIONS.md): how language models should read these files
+- [Citation guidelines](docs/CITATION.md)
+- [Changelog](CHANGELOG.md): versions and corrections
+
+## Licence
+
+Data and documentation: [CC BY 4.0](LICENSE). You may use them for any purpose, commercial included, if you credit EstateRadar, link to the source and say what you changed. Scripts: [MIT](LICENSE-CODE).
+
+The licence covers the aggregates in this repository. It does not cover individual listings, source catalogues, photos, texts or the EstateRadar name and logo.
+
+## Corrections
+
+Found an error? [Open an issue](https://github.com/estateradarcy2account/EstateRadar-Cyprus-Open-Data/issues) with the file, the row and your source. Corrections are released as a new version and listed in the changelog.

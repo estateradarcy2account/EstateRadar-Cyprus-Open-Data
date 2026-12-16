@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below. The figures are asking prices, not transaction prices."
+type: dataset
+title: "EstateRadar Cyprus Open Data"
+abstract: "Aggregated asking-price and asking-rent statistics of the Cyprus property market, with sample sizes, method and limitations."
+authors:
+  - name: "EstateRadar"
+    website: "https://estateradar.cy"
+version: 0.1.0
+license: CC-BY-4.0
+url: "https://estateradar.cy/en/market-reports"
+repository: "https://github.com/estateradarcy2account/EstateRadar-Cyprus-Open-Data"
+keywords:
+  - Cyprus
+  - real estate
+  - property prices
+  - asking prices
+  - price index
+  - rents
+  - open data

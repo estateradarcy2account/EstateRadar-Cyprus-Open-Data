@@ -1,0 +1,673 @@
+{
+  "name": "estateradar-cyprus-open-data",
+  "title": "EstateRadar Cyprus Open Data",
+  "version": "0.1.0",
+  "homepage": "https://estateradar.cy/en/market-reports",
+  "description": "Aggregated asking-price statistics of the Cyprus property market, with sample sizes, method and limitations.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "EstateRadar",
+      "path": "https://estateradar.cy",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "name": "cyprus-asking-prices",
+      "title": "Cyprus Asking Prices by City, Property Type and Construction Stage",
+      "description": "Median asking prices and prices per square metre of homes for sale in Cyprus by city, type, construction stage and apartment bedrooms, with the distribution by price band.",
+      "path": "data/cyprus-asking-prices/cyprus-asking-prices.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "Homes for sale shown on EstateRadar: a third-party catalogue of new-build homes and EstateRadar's own listings base, published only as aggregates.",
+          "path": "https://estateradar.cy/en/market-reports"
+        }
+      ],
+      "estateradar:metadata": {
+        "name": "cyprus-asking-prices",
+        "title": "Cyprus Asking Prices by City, Property Type and Construction Stage",
+        "description": "Median asking prices and prices per square metre of homes for sale in Cyprus by city, type, construction stage and apartment bedrooms, with the distribution by price band.",
+        "status": "active",
+        "updated": "2026-12-16",
+        "observation_period": {
+          "from": "2026-12-07",
+          "to": "2026-12-16"
+        },
+        "observations_from": "2026-12-07",
+        "geography": [
+          "Cyprus",
+          "Limassol",
+          "Paphos",
+          "Larnaca",
+          "Nicosia",
+          "Famagusta"
+        ],
+        "sample_size": {
+          "unit": "distinct properties for sale",
+          "value": 6349
+        },
+        "price_basis": "asking",
+        "reliability": "medium",
+        "reliability_reason": "Large sample, but one date and mostly new-build homes.",
+        "source": "Homes for sale shown on EstateRadar: a third-party catalogue of new-build homes and EstateRadar's own listings base, published only as aggregates.",
+        "publisher": "EstateRadar",
+        "canonical_url": "https://estateradar.cy/en/market-reports",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "method": "market-report-v1",
+        "method_url": "https://estateradar.cy/en/market-reports#methodology",
+        "methodology": "Every property counts once. The most extreme 1% of prices at each end is limited before the median is taken. A row needs at least 20 properties. Price per square metre uses internal area and excludes land.",
+        "limitations": [
+          "Asking prices of listed homes, not transaction prices and not valuations.",
+          "New-build homes are over-represented: the figures do not describe the whole Cyprus market or the resale market.",
+          "New-build asking prices are generally quoted without VAT, so the amount a buyer pays can be higher.",
+          "Calculated on 2026-12-16; the new-build catalogue behind most of the rows is dated 2026-12-07.",
+          "City medians mix very different districts and property types. Do not read a difference between cities as a difference for the same home.",
+          "The commercial row mixes offices, shops and other premises, so it is marked low."
+        ]
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "as_of",
+            "type": "date",
+            "description": "Date of the calculation",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "section",
+            "type": "string",
+            "description": "How homes are grouped",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "overall",
+                "city",
+                "property_type",
+                "completion_status",
+                "apartment_bedrooms",
+                "budget_band"
+              ]
+            }
+          },
+          {
+            "name": "segment",
+            "type": "string",
+            "description": "The group: a city, a type, a stage, a number of bedrooms or a price band in euro (lt200 is under 200,000; 200to350 is 200,000 to 350,000; gte1m is 1,000,000 and above)",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "median_asking_price_eur",
+            "type": "number",
+            "description": "Median asking price, euro. Empty in price bands"
+          },
+          {
+            "name": "p25_asking_price_eur",
+            "type": "number",
+            "description": "25th percentile of asking prices, euro. Empty in price bands"
+          },
+          {
+            "name": "p75_asking_price_eur",
+            "type": "number",
+            "description": "75th percentile of asking prices, euro. Empty in price bands"
+          },
+          {
+            "name": "median_asking_price_eur_per_sqm",
+            "type": "number",
+            "description": "Median asking price per square metre of internal area, euro. Empty in price bands"
+          },
+          {
+            "name": "homes",
+            "type": "integer",
+            "description": "Distinct properties in the group",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "homes_with_area",
+            "type": "integer",
+            "description": "Properties that also state an internal area. Empty in price bands"
+          },
+          {
+            "name": "share_of_homes",
+            "type": "number",
+            "description": "Share of all properties, 0 to 1. Only in price bands"
+          },
+          {
+            "name": "price_basis",
+            "type": "string",
+            "description": "Always asking",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "asking"
+              ]
+            }
+          },
+          {
+            "name": "reliability",
+            "type": "string",
+            "description": "low, medium or high; see the methodology",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "as_of",
+          "section",
+          "segment"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "cyprus-area-asking-prices",
+      "title": "Cyprus Asking Prices per Square Metre by Area",
+      "description": "Median asking price per square metre of homes for sale on EstateRadar, by area.",
+      "path": "data/cyprus-area-asking-prices/cyprus-area-asking-prices.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "Homes for sale shown on EstateRadar: a third-party catalogue of new-build homes and EstateRadar's own listings base, published only as aggregates.",
+          "path": "https://estateradar.cy/en/areas"
+        }
+      ],
+      "estateradar:metadata": {
+        "name": "cyprus-area-asking-prices",
+        "title": "Cyprus Asking Prices per Square Metre by Area",
+        "description": "Median asking price per square metre of homes for sale on EstateRadar, by area.",
+        "status": "active",
+        "updated": "2026-12-16",
+        "observation_period": {
+          "from": "2026-12-07",
+          "to": "2026-12-16"
+        },
+        "observations_from": "2026-12-07",
+        "geography": [
+          "Ayia Napa, Famagusta",
+          "Paralimni, Famagusta",
+          "Protaras, Famagusta",
+          "Aradippou, Larnaca",
+          "Livadia, Larnaca",
+          "Mackenzie, Larnaca",
+          "Oroklini, Larnaca",
+          "Agios Athanasios, Limassol",
+          "Agios Tychonas, Limassol",
+          "Germasogeia, Limassol",
+          "Kato Polemidia, Limassol",
+          "Mesa Geitonia, Limassol",
+          "Mouttagiaka, Limassol",
+          "Parekklisia, Limassol",
+          "Ypsonas, Limassol",
+          "Zakaki, Limassol",
+          "Chloraka, Paphos",
+          "Coral Bay, Paphos",
+          "Geroskipou, Paphos",
+          "Kissonerga, Paphos",
+          "Peyia, Paphos",
+          "Universal, Paphos"
+        ],
+        "sample_size": {
+          "unit": "sale listings in the published areas",
+          "value": 3732
+        },
+        "price_basis": "asking",
+        "reliability": "medium",
+        "reliability_reason": "One date, mostly new-build homes; areas with fewer than 20 listings are marked low.",
+        "source": "Homes for sale shown on EstateRadar: a third-party catalogue of new-build homes and EstateRadar's own listings base, published only as aggregates.",
+        "publisher": "EstateRadar",
+        "canonical_url": "https://estateradar.cy/en/areas",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "method": "er-area-asking-price-sqm@1",
+        "method_url": "https://github.com/estateradarcy2account/EstateRadar-Cyprus-Open-Data/blob/main/docs/METHODOLOGY.md#asking-prices-by-area",
+        "methodology": "Asking price divided by internal area for every home for sale with both figures, then the median per area, rounded to a whole euro. Land is excluded. An area needs at least 8 such homes in at least two developments. Reliability is medium from 20 homes, otherwise low.",
+        "limitations": [
+          "Asking prices of listed homes, not transaction prices and not valuations.",
+          "New-build homes are over-represented: the figures do not describe the whole Cyprus market or the resale market.",
+          "New-build asking prices are generally quoted without VAT, so the amount a buyer pays can be higher.",
+          "Calculated on 2026-12-16; the new-build catalogue behind most of the rows is dated 2026-12-07.",
+          "In a small area one large development can set the median.",
+          "Areas missing from the file have too few listings. Their price is unknown, not zero."
+        ]
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "as_of",
+            "type": "date",
+            "description": "Date of the calculation",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Area as named on EstateRadar; not an official administrative boundary",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "median_asking_price_eur_per_sqm",
+            "type": "number",
+            "description": "Median asking price, euro per square metre of internal area",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sale_listings",
+            "type": "integer",
+            "description": "Homes for sale in the area on that date",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sample_size",
+            "type": "integer",
+            "description": "Homes with both price and area, used for the median. Empty means not recorded; it is at least 8 and at most sale_listings"
+          },
+          {
+            "name": "price_basis",
+            "type": "string",
+            "description": "Always asking",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "asking"
+              ]
+            }
+          },
+          {
+            "name": "reliability",
+            "type": "string",
+            "description": "low, medium or high; see the methodology",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "EstateRadar page of the area",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": [
+          "as_of",
+          "city",
+          "area"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "cyprus-area-asking-rents",
+      "title": "Cyprus Asking Rents per Square Metre by Area",
+      "description": "Median monthly asking rent per square metre of long-term rental homes listed on EstateRadar, by area.",
+      "path": "data/cyprus-area-asking-rents/cyprus-area-asking-rents.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "Long-term rental listings in EstateRadar's own listings base, published only as aggregates.",
+          "path": "https://estateradar.cy/en/radar"
+        }
+      ],
+      "estateradar:metadata": {
+        "name": "cyprus-area-asking-rents",
+        "title": "Cyprus Asking Rents per Square Metre by Area",
+        "description": "Median monthly asking rent per square metre of long-term rental homes listed on EstateRadar, by area.",
+        "status": "active",
+        "updated": "2026-12-16",
+        "observation_period": {
+          "from": "2026-12-16",
+          "to": "2026-12-16"
+        },
+        "observations_from": "2026-12-16",
+        "geography": [
+          "Agios Athanasios, Limassol",
+          "Agios Tychonas, Limassol",
+          "Germasogeia, Limassol",
+          "Kato Polemidia, Limassol",
+          "Mesa Geitonia, Limassol",
+          "Mouttagiaka, Limassol",
+          "Parekklisia, Limassol",
+          "Chloraka, Paphos",
+          "Kato Paphos, Paphos",
+          "Universal, Paphos"
+        ],
+        "sample_size": {
+          "unit": "rental listings in the published areas",
+          "value": 166
+        },
+        "price_basis": "asking",
+        "reliability": "low",
+        "reliability_reason": "Most areas have fewer than 20 rental listings.",
+        "source": "Long-term rental listings in EstateRadar's own listings base, published only as aggregates.",
+        "publisher": "EstateRadar",
+        "canonical_url": "https://estateradar.cy/en/radar",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "method": "er-area-asking-rent-sqm@1",
+        "method_url": "https://github.com/estateradarcy2account/EstateRadar-Cyprus-Open-Data/blob/main/docs/METHODOLOGY.md#asking-rents",
+        "methodology": "Rent divided by internal area for every long-term rental with both figures, then the median per area, rounded to a whole euro. An area needs at least 8 such homes. Reliability is medium from 20 homes, otherwise low.",
+        "limitations": [
+          "Asking rents of listed homes, not rents agreed in contracts.",
+          "Small samples: with 8 to 19 listings one building can move the median.",
+          "One date only. It shows no trend.",
+          "Areas missing from the file have too few listings. Their rent is unknown, not zero.",
+          "Do not divide these rents by sale prices to state a rental yield: the homes for rent and for sale are different homes."
+        ]
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "as_of",
+            "type": "date",
+            "description": "Date of the calculation",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Area as named on EstateRadar; not an official administrative boundary",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "median_asking_rent_eur_per_sqm_month",
+            "type": "number",
+            "description": "Median asking rent, euro per square metre of internal area per month",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "rent_listings",
+            "type": "integer",
+            "description": "Rental listings in the area on that date",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sample_size",
+            "type": "integer",
+            "description": "Listings with both rent and area, used for the median. Empty means not recorded; it is at least 8 and at most rent_listings"
+          },
+          {
+            "name": "price_basis",
+            "type": "string",
+            "description": "Always asking",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "asking"
+              ]
+            }
+          },
+          {
+            "name": "reliability",
+            "type": "string",
+            "description": "low, medium or high; see the methodology",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "EstateRadar page of the area",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": [
+          "as_of",
+          "city",
+          "area"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "cyprus-new-build-price-index",
+      "title": "Cyprus New-Build Asking-Price Index, September to November 2026",
+      "description": "Monthly like-for-like index of asking prices of off-plan and under-construction homes in Cyprus. Closed historical series: it is not extended.",
+      "path": "data/cyprus-new-build-price-index/cyprus-new-build-price-index.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "sources": [
+        {
+          "title": "Asking prices of new-build listings recorded daily by EstateRadar in 2026, published only as aggregates.",
+          "path": "https://estateradar.cy/en/market-reports/new-build-price-index"
+        }
+      ],
+      "estateradar:metadata": {
+        "name": "cyprus-new-build-price-index",
+        "title": "Cyprus New-Build Asking-Price Index, September to November 2026",
+        "description": "Monthly like-for-like index of asking prices of off-plan and under-construction homes in Cyprus. Closed historical series: it is not extended.",
+        "status": "closed",
+        "updated": "2026-12-16",
+        "observation_period": {
+          "from": "2026-09",
+          "to": "2026-11"
+        },
+        "observations_from": "2026-08-24",
+        "geography": [
+          "Cyprus",
+          "Larnaca",
+          "Limassol",
+          "Paphos"
+        ],
+        "sample_size": {
+          "unit": "distinct homes in the latest national month",
+          "value": 1328
+        },
+        "price_basis": "asking",
+        "reliability": "low",
+        "reliability_reason": "Three months only, and many listings kept the price they were first uploaded with.",
+        "source": "Asking prices of new-build listings recorded daily by EstateRadar in 2026, published only as aggregates.",
+        "publisher": "EstateRadar",
+        "canonical_url": "https://estateradar.cy/en/market-reports/new-build-price-index",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "method": "er-newbuild-asking-index@1",
+        "method_url": "https://estateradar.cy/en/market-reports/new-build-price-index#methodology",
+        "methodology": "Groups are city x property type x bedrooms x construction stage. A group needs at least 8 homes a day and 14 days in a month. A month of a group is the median of its daily medians. The monthly change is the mean log change of the same groups in both months, weighted by homes, then chained from 100. A month is published from 5 groups and 100 homes nationally, 3 groups and 50 homes for a city.",
+        "limitations": [
+          "Asking prices of listed homes, not transaction prices and not valuations.",
+          "Limassol and Larnaca show 0.0% in every month. This can mean that listings were not repriced; it is not evidence of a flat market.",
+          "Moves of 1 to 2 percent over a period this short can be noise.",
+          "The sample is what EstateRadar listed, not the whole market. There is no Nicosia or Famagusta series, because their samples did not pass the publication rules.",
+          "Do not chain this index to figures of the current market report: they use a different catalogue."
+        ]
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "geography_level",
+            "type": "string",
+            "description": "country or city",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "country",
+                "city"
+              ]
+            }
+          },
+          {
+            "name": "geography",
+            "type": "string",
+            "description": "Cyprus, or a city as named on EstateRadar",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "metric",
+            "type": "string",
+            "description": "What the index follows: the median asking price, or the median asking price per square metre",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "median_price",
+                "median_price_per_sqm"
+              ]
+            }
+          },
+          {
+            "name": "month",
+            "type": "yearmonth",
+            "description": "Calendar month, YYYY-MM",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "index",
+            "type": "number",
+            "description": "Index value, first published month = 100",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "month_on_month_pct",
+            "type": "number",
+            "description": "Change on the previous month, percent. Empty in the base month: there is nothing to compare with. Empty is not zero"
+          },
+          {
+            "name": "matched_groups",
+            "type": "integer",
+            "description": "Groups of comparable homes behind the value",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "matched_properties",
+            "type": "integer",
+            "description": "Homes behind the value",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "excluded_groups",
+            "type": "integer",
+            "description": "Groups left out as data breaks (change above +50% or below -33%)",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "base_month",
+            "type": "yearmonth",
+            "description": "Month in which the index equals 100",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "price_basis",
+            "type": "string",
+            "description": "Always asking: no transaction prices are used",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "asking"
+              ]
+            }
+          },
+          {
+            "name": "reliability",
+            "type": "string",
+            "description": "low, medium or high; see the methodology",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "geography_level",
+          "geography",
+          "metric",
+          "month"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}
