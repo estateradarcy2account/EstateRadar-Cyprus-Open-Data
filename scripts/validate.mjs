@@ -47,6 +47,11 @@ for (const resource of pkg.resources) {
   const json = JSON.parse(read(resource.path.replace(/\.csv$/, ".json")));
   check(JSON.stringify(json.metadata) === JSON.stringify(meta), `${resource.name}: JSON metadata differs from datapackage.json`);
   check(json.data.length === rows.length, `${resource.name}: JSON and CSV have a different number of rows`);
+  // The overview tables are written by hand: their sample must be the one in the metadata.
+  for (const [file, locale] of [["README.md", "en"], ["README.ru.md", "ru"]]) {
+    const line = read(file).split("\n").find((text) => text.includes(`${resource.name}.csv)`)) ?? "";
+    check(line.replace(/[,\s\u00a0]/g, "").includes(`|${meta.sample_size?.value}`), `${file}: the sample of ${resource.name} (${locale}) differs from its metadata`);
+  }
   const keys = new Set();
   rows.forEach((row, n) => {
     const at = `${resource.name} row ${n + 2}`;

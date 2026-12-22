@@ -80,6 +80,7 @@
           "New-build asking prices are generally quoted without VAT, so the amount a buyer pays can be higher.",
           "Calculated on 2026-12-16; the new-build catalogue behind most of the rows is dated 2026-12-07.",
           "City medians mix very different districts and property types. Do not read a difference between cities as a difference for the same home.",
+          "Country, city and stage rows also count commercial premises (206 in total). For homes only, read the property type rows or the dataset by area.",
           "The commercial row mixes offices, shops and other premises, so it is marked low."
         ]
       },
@@ -140,7 +141,7 @@
           {
             "name": "homes",
             "type": "integer",
-            "description": "Distinct properties in the group",
+            "description": "Distinct properties in the group; outside the property type and bedroom rows this includes commercial premises",
             "constraints": {
               "required": true
             }
@@ -209,10 +210,10 @@
         "title": "Cyprus Asking Prices per Square Metre by Area",
         "description": "Median asking price per square metre of homes for sale on EstateRadar, by area.",
         "status": "active",
-        "updated": "2026-12-16",
+        "updated": "2026-12-22",
         "observation_period": {
           "from": "2026-12-07",
-          "to": "2026-12-16"
+          "to": "2026-12-22"
         },
         "observations_from": "2026-12-07",
         "geography": [
@@ -240,12 +241,12 @@
           "Universal, Paphos"
         ],
         "sample_size": {
-          "unit": "sale listings in the published areas",
-          "value": 3732
+          "unit": "homes behind the medians of the published areas",
+          "value": 3118
         },
         "price_basis": "asking",
         "reliability": "medium",
-        "reliability_reason": "One date, mostly new-build homes; areas with fewer than 20 listings, or where one development dominates, are marked low.",
+        "reliability_reason": "One date, mostly new-build homes; areas with fewer than 20 homes, or where one development dominates, are marked low.",
         "source": "Homes for sale shown on EstateRadar: a third-party catalogue of new-build homes and EstateRadar's own listings base, published only as aggregates.",
         "author": "EstateRadar by Synrea",
         "publisher": "EstateRadar by Synrea",
@@ -255,14 +256,14 @@
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "method": "er-area-asking-price-sqm@1",
         "method_url": "https://github.com/estateradarcy2account/EstateRadar-Cyprus-Open-Data/blob/main/docs/METHODOLOGY.md#asking-prices-by-area",
-        "methodology": "Asking price divided by internal area for every home for sale with both figures, then the median per area, rounded to a whole euro. Land is excluded. An area needs at least 8 such homes in at least two developments. Reliability is medium from 20 homes if no development supplies 40% or more of them, otherwise low.",
+        "methodology": "Asking price divided by internal area for every home for sale with both figures, then the median per area, rounded to a whole euro. Land, commercial premises and listings without a stated type are excluded. An area needs at least 8 such homes in at least two developments. Reliability is medium from 20 homes if no development supplies 40% or more of them, otherwise low.",
         "limitations": [
           "Asking prices of listed homes, not transaction prices and not valuations.",
           "New-build homes are over-represented: the figures do not describe the whole Cyprus market or the resale market.",
           "New-build asking prices are generally quoted without VAT, so the amount a buyer pays can be higher.",
-          "Calculated on 2026-12-16; the new-build catalogue behind most of the rows is dated 2026-12-07.",
-          "In Mackenzie, Oroklini, Kato Polemidia, Mouttagiaka, Parekklisia one development supplies 40% or more of the catalogue homes and can set the median, so these rows are marked low.",
-          "All homes except land are counted. The area guides on EstateRadar state a median of apartments and villas only, so the two figures can differ, most of all in areas with few homes.",
+          "Calculated on 2026-12-22; the new-build catalogue behind most of the rows is dated 2026-12-07.",
+          "In Kato Polemidia, Mackenzie, Oroklini, Parekklisia, Universal, Zakaki one development supplies 40% or more of the homes and can set the median, so these rows are marked low.",
+          "Homes only: land, commercial premises and listings without a stated type are left out. The area guides on EstateRadar state a median of apartments and villas from the new-build catalogue only, so the two figures can differ, most of all in areas with few homes.",
           "Areas missing from the file have too few listings. Their price is unknown, not zero."
         ]
       },
@@ -303,7 +304,15 @@
           {
             "name": "sale_listings",
             "type": "integer",
-            "description": "Homes for sale in the area on that date",
+            "description": "Homes for sale in the area on that date, without commercial premises, land and listings of unstated type",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sample_size",
+            "type": "integer",
+            "description": "Homes with both price and internal area: the median is calculated from them",
             "constraints": {
               "required": true
             }
@@ -370,31 +379,29 @@
         "title": "Cyprus Asking Rents per Square Metre by Area",
         "description": "Median monthly asking rent per square metre of long-term rental homes listed on EstateRadar, by area.",
         "status": "active",
-        "updated": "2026-12-16",
+        "updated": "2026-12-22",
         "observation_period": {
-          "from": "2026-12-16",
-          "to": "2026-12-16"
+          "from": "2026-12-22",
+          "to": "2026-12-22"
         },
-        "observations_from": "2026-12-16",
+        "observations_from": "2026-12-22",
         "geography": [
           "Agios Athanasios, Limassol",
           "Agios Tychonas, Limassol",
           "Germasogeia, Limassol",
           "Kato Polemidia, Limassol",
           "Mesa Geitonia, Limassol",
-          "Mouttagiaka, Limassol",
           "Parekklisia, Limassol",
           "Chloraka, Paphos",
-          "Kato Paphos, Paphos",
           "Universal, Paphos"
         ],
         "sample_size": {
-          "unit": "rental listings in the published areas",
-          "value": 166
+          "unit": "homes behind the medians of the published areas",
+          "value": 135
         },
         "price_basis": "asking",
         "reliability": "low",
-        "reliability_reason": "Most areas have fewer than 20 rental listings.",
+        "reliability_reason": "Most areas have fewer than 20 homes for rent.",
         "source": "Long-term rental listings in EstateRadar's own listings base, published only as aggregates.",
         "author": "EstateRadar by Synrea",
         "publisher": "EstateRadar by Synrea",
@@ -404,10 +411,10 @@
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "method": "er-area-asking-rent-sqm@1",
         "method_url": "https://github.com/estateradarcy2account/EstateRadar-Cyprus-Open-Data/blob/main/docs/METHODOLOGY.md#asking-rents",
-        "methodology": "Rent divided by internal area for every long-term rental with both figures, then the median per area, rounded to a whole euro. An area needs at least 8 such homes. Reliability is medium from 20 homes, otherwise low.",
+        "methodology": "Rent divided by internal area for every home for long-term rent with both figures, then the median per area, rounded to a whole euro. Commercial premises and listings without a stated type are excluded. An area needs at least 8 such homes. Reliability is medium from 20 homes, otherwise low.",
         "limitations": [
           "Asking rents of listed homes, not rents agreed in contracts.",
-          "Small samples: with 8 to 19 listings one building can move the median.",
+          "Small samples: with 8 to 19 homes one building can move the median.",
           "One date only. It shows no trend.",
           "Areas missing from the file have too few listings. Their rent is unknown, not zero.",
           "Do not divide these rents by sale prices to state a rental yield: the homes for rent and for sale are different homes."
@@ -450,7 +457,15 @@
           {
             "name": "rent_listings",
             "type": "integer",
-            "description": "Rental listings in the area on that date",
+            "description": "Homes for rent in the area on that date, without commercial premises and listings of unstated type",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sample_size",
+            "type": "integer",
+            "description": "Homes with both rent and internal area: the median is calculated from them",
             "constraints": {
               "required": true
             }

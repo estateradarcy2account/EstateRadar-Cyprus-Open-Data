@@ -13,7 +13,7 @@
 
 ## Sources
 
-Sale figures combine two sources shown on EstateRadar: a third-party catalogue of new-build homes, release of 7 December 2026, and EstateRadar's own listings base, read on 16 December 2026. Rents come only from the own listings base. The price index uses new-build listings that EstateRadar recorded daily in autumn 2026, a different set of listings.
+Sale figures combine two sources shown on EstateRadar: a third-party catalogue of new-build homes, release of 7 December 2026, and EstateRadar's own listings base, read on 16 December 2026 for the prices by city and on 22 December 2026 for the datasets by area. Rents come only from the own listings base. The price index uses new-build listings that EstateRadar recorded daily in autumn 2026, a different set of listings.
 
 New-build asking prices are generally quoted without VAT.
 
@@ -31,17 +31,24 @@ Method `market-report-v1`. Every property counts once. The most extreme 1% of pr
 
 ## Asking prices by area
 
-Method `er-area-asking-price-sqm@1`. The asking price of each home is divided by its internal area. The figure is the median of the area, rounded to a whole euro. An area needs at least 8 such homes in at least two developments.
+Method `er-area-asking-price-sqm@1`. The asking price of each home is divided by its internal area. The figure is the median of the area, rounded to a whole euro. An area needs at least 8 such homes in at least two developments. `sample_size` is the number of homes behind the median.
 
-All homes except land are counted. The area guides on the site state a median of apartments and villas only, so the two can differ. In Ayia Napa this file gives €11,465 and the guide €9,892: a few dozen homes, of very different kinds, stand behind both.
+Homes only: land, commercial premises and listings without a stated type are left out. If one development supplies 40% or more of the homes, the row is marked low.
 
-If one development supplies 40% or more of the catalogue homes of an area, the row is marked low.
-
-Areas follow the EstateRadar area guides. They are not official administrative boundaries.
+Areas follow the EstateRadar area guides. They are not official administrative boundaries. A home whose listing names only the city is placed by the locations of its neighbours, so a new listing can move a development to another area.
 
 ## Asking rents
 
-Method `er-area-asking-rent-sqm@1`. The monthly asking rent of each long-term rental is divided by its internal area. The figure is the median of the area, rounded to a whole euro. An area needs at least 8 such homes. All sizes and furnishing levels are mixed, and small flats usually ask more per square metre than large ones.
+Method `er-area-asking-rent-sqm@1`. The monthly asking rent of each home for long-term rent is divided by its internal area. The figure is the median of the area, rounded to a whole euro. An area needs at least 8 such homes. Commercial premises and listings without a stated type are left out. All sizes and furnishing levels are mixed, and small flats usually ask more per square metre than large ones.
+
+## Why figures on EstateRadar can differ
+
+| Where | What is counted | Compare with |
+|---|---|---|
+| Market report and `cyprus-asking-prices` | All properties for sale. Country and city rows include commercial premises; price per square metre excludes land; the extreme 1% at each end is limited | Each other. They are the same figures |
+| Radar areas | The same method as the two datasets by area from the first Radar calculation after 22 December 2026. The calculation of 16 December still included commercial premises | The datasets by area, on the same date |
+| Area guides | Apartments and villas of the new-build catalogue only. No penthouses, townhouses or own listings | Other area guides only. Ayia Napa: €9,892 in the guide, €11,465 in the dataset |
+| Price index | Matched groups of off-plan and under-construction homes, September to November 2026, from another set of listings | Nothing else. It is an index, not a price level |
 
 ## New-build price index
 

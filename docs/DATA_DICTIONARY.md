@@ -15,7 +15,7 @@ File: `data/cyprus-asking-prices/cyprus-asking-prices.csv`. One row per `as_of`,
 | `p25_asking_price_eur` | number | yes | 25th percentile of asking prices, euro. Empty in price bands |
 | `p75_asking_price_eur` | number | yes | 75th percentile of asking prices, euro. Empty in price bands |
 | `median_asking_price_eur_per_sqm` | number | yes | Median asking price per square metre of internal area, euro. Empty in price bands |
-| `homes` | integer | no | Distinct properties in the group |
+| `homes` | integer | no | Distinct properties in the group; outside the property type and bedroom rows this includes commercial premises |
 | `homes_with_area` | integer | yes | Properties that also state an internal area. Empty in price bands |
 | `share_of_homes` | number | yes | Share of all properties, 0 to 1. Only in price bands |
 | `price_basis` | string | no | Always asking |
@@ -31,7 +31,8 @@ File: `data/cyprus-area-asking-prices/cyprus-area-asking-prices.csv`. One row pe
 | `city` | string | no | City |
 | `area` | string | no | Area as named on EstateRadar; not an official administrative boundary |
 | `median_asking_price_eur_per_sqm` | number | no | Median asking price, euro per square metre of internal area |
-| `sale_listings` | integer | no | Homes for sale in the area on that date |
+| `sale_listings` | integer | no | Homes for sale in the area on that date, without commercial premises, land and listings of unstated type |
+| `sample_size` | integer | no | Homes with both price and internal area: the median is calculated from them |
 | `price_basis` | string | no | Always asking |
 | `reliability` | string | no | low, medium or high; see the methodology |
 | `url` | string | no | EstateRadar page of the area |
@@ -46,7 +47,8 @@ File: `data/cyprus-area-asking-rents/cyprus-area-asking-rents.csv`. One row per 
 | `city` | string | no | City |
 | `area` | string | no | Area as named on EstateRadar; not an official administrative boundary |
 | `median_asking_rent_eur_per_sqm_month` | number | no | Median asking rent, euro per square metre of internal area per month |
-| `rent_listings` | integer | no | Rental listings in the area on that date |
+| `rent_listings` | integer | no | Homes for rent in the area on that date, without commercial premises and listings of unstated type |
+| `sample_size` | integer | no | Homes with both rent and internal area: the median is calculated from them |
 | `price_basis` | string | no | Always asking |
 | `reliability` | string | no | low, medium or high; see the methodology |
 | `url` | string | no | EstateRadar page of the area |

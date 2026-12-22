@@ -8,12 +8,12 @@
 
 ## Наборы данных
 
-| Набор | Период | Достоверность | Файлы | Основная страница |
-|---|---|---|---|---|
-| Цены предложения по городам, типам и стадиям строительства | 7–16 декабря 2026 | средняя | [CSV](data/cyprus-asking-prices/cyprus-asking-prices.csv), [JSON](data/cyprus-asking-prices/cyprus-asking-prices.json) | [Отчёт о рынке](https://estateradar.cy/ru/market-reports) |
-| Цены предложения за м² по районам | 7–16 декабря 2026 | средняя | [CSV](data/cyprus-area-asking-prices/cyprus-area-asking-prices.csv), [JSON](data/cyprus-area-asking-prices/cyprus-area-asking-prices.json) | [Районы](https://estateradar.cy/ru/areas) |
-| Ставки аренды за м² по районам | 16 декабря 2026 | низкая, в крупных районах средняя | [CSV](data/cyprus-area-asking-rents/cyprus-area-asking-rents.csv), [JSON](data/cyprus-area-asking-rents/cyprus-area-asking-rents.json) | [Радар](https://estateradar.cy/ru/radar) |
-| Индекс цен предложения в новостройках | сентябрь–ноябрь 2026, ряд закрыт | низкая | [CSV](data/cyprus-new-build-price-index/cyprus-new-build-price-index.csv), [JSON](data/cyprus-new-build-price-index/cyprus-new-build-price-index.json) | [Индекс цен](https://estateradar.cy/ru/market-reports/new-build-price-index) |
+| Набор | Период | Выборка | Достоверность | Файлы | Основная страница |
+|---|---|---|---|---|---|
+| Цены предложения по городам, типам и стадиям строительства | 7–16 декабря 2026 | 6 349 объектов | средняя | [CSV](data/cyprus-asking-prices/cyprus-asking-prices.csv), [JSON](data/cyprus-asking-prices/cyprus-asking-prices.json) | [Отчёт о рынке](https://estateradar.cy/ru/market-reports) |
+| Цены предложения за м² по районам | 7–22 декабря 2026 | 3 118 объектов | средняя, в 6 районах из 22 низкая | [CSV](data/cyprus-area-asking-prices/cyprus-area-asking-prices.csv), [JSON](data/cyprus-area-asking-prices/cyprus-area-asking-prices.json) | [Районы](https://estateradar.cy/ru/areas) |
+| Ставки аренды за м² по районам | 22 декабря 2026 | 135 объектов | низкая, в Гермасойе средняя | [CSV](data/cyprus-area-asking-rents/cyprus-area-asking-rents.csv), [JSON](data/cyprus-area-asking-rents/cyprus-area-asking-rents.json) | [Радар](https://estateradar.cy/ru/radar) |
+| Индекс цен предложения в новостройках | сентябрь–ноябрь 2026, ряд закрыт | 1 328 объектов в ноябре | низкая | [CSV](data/cyprus-new-build-price-index/cyprus-new-build-price-index.csv), [JSON](data/cyprus-new-build-price-index/cyprus-new-build-price-index.json) | [Индекс цен](https://estateradar.cy/ru/market-reports/new-build-price-index) |
 
 Названия столбцов в файлах английские. Их описание: [словарь данных](docs/DATA_DICTIONARY.md).
 

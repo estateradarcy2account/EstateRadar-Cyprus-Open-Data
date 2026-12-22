@@ -41,6 +41,7 @@
       "New-build asking prices are generally quoted without VAT, so the amount a buyer pays can be higher.",
       "Calculated on 2026-12-16; the new-build catalogue behind most of the rows is dated 2026-12-07.",
       "City medians mix very different districts and property types. Do not read a difference between cities as a difference for the same home.",
+      "Country, city and stage rows also count commercial premises (206 in total). For homes only, read the property type rows or the dataset by area.",
       "The commercial row mixes offices, shops and other premises, so it is marked low."
     ]
   },
