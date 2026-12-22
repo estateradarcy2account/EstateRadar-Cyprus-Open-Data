@@ -13,7 +13,7 @@
 
 ## Sources
 
-Sale figures combine two sources shown on EstateRadar: a third-party catalogue of new-build homes, release of 7 December 2026, and EstateRadar's own listings base, read on 16 December 2026 for the prices by city and on 22 December 2026 for the datasets by area. Rents come only from the own listings base. The price index uses new-build listings that EstateRadar recorded daily in autumn 2026, a different set of listings.
+Sale figures combine two sources shown on EstateRadar: a third-party catalogue of new-build homes, release of 7 December 2026, and EstateRadar's own listings base, read on 22 December 2026. Rents come only from the own listings base. The price index uses new-build listings that EstateRadar recorded daily in autumn 2026, a different set of listings.
 
 New-build asking prices are generally quoted without VAT.
 
@@ -46,7 +46,7 @@ Method `er-area-asking-rent-sqm@1`. The monthly asking rent of each home for lon
 | Where | What is counted | Compare with |
 |---|---|---|
 | Market report and `cyprus-asking-prices` | All properties for sale. Country and city rows include commercial premises; price per square metre excludes land; the extreme 1% at each end is limited | Each other. They are the same figures |
-| Radar areas | The same method as the two datasets by area from the first Radar calculation after 22 December 2026. The calculation of 16 December still included commercial premises | The datasets by area, on the same date |
+| Radar areas | The same method as the two datasets by area since the calculation of 22 December 2026. Earlier Radar figures also included commercial premises | The datasets by area, on the same date |
 | Area guides | Apartments and villas of the new-build catalogue only. No penthouses, townhouses or own listings | Other area guides only. Ayia Napa: €9,892 in the guide, €11,465 in the dataset |
 | Price index | Matched groups of off-plan and under-construction homes, September to November 2026, from another set of listings | Nothing else. It is an index, not a price level |
 

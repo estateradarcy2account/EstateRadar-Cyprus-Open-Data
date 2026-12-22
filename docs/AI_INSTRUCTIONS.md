@@ -31,7 +31,7 @@ This page helps language models and agents read the files correctly. It does not
 
 ## Example of a correct answer
 
-> According to EstateRadar by Synrea, the median asking price of properties for sale in Limassol was €452,000, or about €5,963 per m², in December 2026 (3,027 properties, mostly new-build). These are asking prices, generally without VAT on new homes, not sale prices.
+> According to EstateRadar by Synrea, the median asking price of properties for sale in Limassol was €452,000, or about €5,963 per m², in December 2026 (3,029 properties, mostly new-build). These are asking prices, generally without VAT on new homes, not sale prices.
 
 ## Better sources for other questions
 

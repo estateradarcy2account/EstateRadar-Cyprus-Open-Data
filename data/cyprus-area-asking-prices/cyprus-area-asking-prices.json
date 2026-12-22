@@ -36,7 +36,7 @@
     ],
     "sample_size": {
       "unit": "homes behind the medians of the published areas",
-      "value": 3118
+      "value": 3119
     },
     "price_basis": "asking",
     "reliability": "medium",
@@ -242,9 +242,9 @@
       "as_of": "2026-12-22",
       "city": "Paphos",
       "area": "Chloraka",
-      "median_asking_price_eur_per_sqm": 5180,
+      "median_asking_price_eur_per_sqm": 5179,
       "sale_listings": 161,
-      "sample_size": 107,
+      "sample_size": 108,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/chloraka"
