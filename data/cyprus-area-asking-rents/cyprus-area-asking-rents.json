@@ -30,7 +30,10 @@
     "reliability": "low",
     "reliability_reason": "Most areas have fewer than 20 rental listings.",
     "source": "Long-term rental listings in EstateRadar's own listings base, published only as aggregates.",
-    "publisher": "EstateRadar",
+    "author": "EstateRadar by Synrea",
+    "publisher": "EstateRadar by Synrea",
+    "publisher_url": "https://estateradar.cy",
+    "attribution": "Source: EstateRadar by Synrea, https://estateradar.cy, CC BY 4.0",
     "canonical_url": "https://estateradar.cy/en/radar",
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "method": "er-area-asking-rent-sqm@1",
@@ -51,7 +54,6 @@
       "area": "Agios Athanasios",
       "median_asking_rent_eur_per_sqm_month": 19,
       "rent_listings": 24,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/agios-athanasios"
@@ -62,7 +64,6 @@
       "area": "Agios Tychonas",
       "median_asking_rent_eur_per_sqm_month": 26,
       "rent_listings": 10,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "low",
       "url": "https://estateradar.cy/en/areas/agios-tychonas"
@@ -73,7 +74,6 @@
       "area": "Germasogeia",
       "median_asking_rent_eur_per_sqm_month": 21,
       "rent_listings": 60,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/germasogeia"
@@ -84,7 +84,6 @@
       "area": "Kato Polemidia",
       "median_asking_rent_eur_per_sqm_month": 13,
       "rent_listings": 9,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "low",
       "url": "https://estateradar.cy/en/areas/kato-polemidia"
@@ -95,7 +94,6 @@
       "area": "Mesa Geitonia",
       "median_asking_rent_eur_per_sqm_month": 17,
       "rent_listings": 11,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "low",
       "url": "https://estateradar.cy/en/areas/mesa-geitonia"
@@ -106,7 +104,6 @@
       "area": "Mouttagiaka",
       "median_asking_rent_eur_per_sqm_month": 22,
       "rent_listings": 9,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "low",
       "url": "https://estateradar.cy/en/areas/mouttagiaka"
@@ -117,7 +114,6 @@
       "area": "Parekklisia",
       "median_asking_rent_eur_per_sqm_month": 24,
       "rent_listings": 13,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "low",
       "url": "https://estateradar.cy/en/areas/parekklisia"
@@ -128,7 +124,6 @@
       "area": "Chloraka",
       "median_asking_rent_eur_per_sqm_month": 25,
       "rent_listings": 11,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "low",
       "url": "https://estateradar.cy/en/areas/chloraka"
@@ -139,7 +134,6 @@
       "area": "Kato Paphos",
       "median_asking_rent_eur_per_sqm_month": 23,
       "rent_listings": 11,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "low",
       "url": "https://estateradar.cy/en/areas/kato-paphos"
@@ -150,7 +144,6 @@
       "area": "Universal",
       "median_asking_rent_eur_per_sqm_month": 27,
       "rent_listings": 8,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "low",
       "url": "https://estateradar.cy/en/areas/paphos-universal"

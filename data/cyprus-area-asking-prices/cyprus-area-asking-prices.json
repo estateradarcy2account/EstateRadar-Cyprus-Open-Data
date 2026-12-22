@@ -40,20 +40,24 @@
     },
     "price_basis": "asking",
     "reliability": "medium",
-    "reliability_reason": "One date, mostly new-build homes; areas with fewer than 20 listings are marked low.",
+    "reliability_reason": "One date, mostly new-build homes; areas with fewer than 20 listings, or where one development dominates, are marked low.",
     "source": "Homes for sale shown on EstateRadar: a third-party catalogue of new-build homes and EstateRadar's own listings base, published only as aggregates.",
-    "publisher": "EstateRadar",
+    "author": "EstateRadar by Synrea",
+    "publisher": "EstateRadar by Synrea",
+    "publisher_url": "https://estateradar.cy",
+    "attribution": "Source: EstateRadar by Synrea, https://estateradar.cy, CC BY 4.0",
     "canonical_url": "https://estateradar.cy/en/areas",
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "method": "er-area-asking-price-sqm@1",
     "method_url": "https://github.com/estateradarcy2account/EstateRadar-Cyprus-Open-Data/blob/main/docs/METHODOLOGY.md#asking-prices-by-area",
-    "methodology": "Asking price divided by internal area for every home for sale with both figures, then the median per area, rounded to a whole euro. Land is excluded. An area needs at least 8 such homes in at least two developments. Reliability is medium from 20 homes, otherwise low.",
+    "methodology": "Asking price divided by internal area for every home for sale with both figures, then the median per area, rounded to a whole euro. Land is excluded. An area needs at least 8 such homes in at least two developments. Reliability is medium from 20 homes if no development supplies 40% or more of them, otherwise low.",
     "limitations": [
       "Asking prices of listed homes, not transaction prices and not valuations.",
       "New-build homes are over-represented: the figures do not describe the whole Cyprus market or the resale market.",
       "New-build asking prices are generally quoted without VAT, so the amount a buyer pays can be higher.",
       "Calculated on 2026-12-16; the new-build catalogue behind most of the rows is dated 2026-12-07.",
-      "In a small area one large development can set the median.",
+      "In Mackenzie, Oroklini, Kato Polemidia, Mouttagiaka, Parekklisia one development supplies 40% or more of the catalogue homes and can set the median, so these rows are marked low.",
+      "All homes except land are counted. The area guides on EstateRadar state a median of apartments and villas only, so the two figures can differ, most of all in areas with few homes.",
       "Areas missing from the file have too few listings. Their price is unknown, not zero."
     ]
   },
@@ -64,7 +68,6 @@
       "area": "Ayia Napa",
       "median_asking_price_eur_per_sqm": 11465,
       "sale_listings": 51,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/ayia-napa"
@@ -75,7 +78,6 @@
       "area": "Paralimni",
       "median_asking_price_eur_per_sqm": 4112,
       "sale_listings": 142,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/paralimni"
@@ -86,7 +88,6 @@
       "area": "Protaras",
       "median_asking_price_eur_per_sqm": 4972,
       "sale_listings": 65,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/protaras"
@@ -97,7 +98,6 @@
       "area": "Aradippou",
       "median_asking_price_eur_per_sqm": 3119,
       "sale_listings": 145,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/aradippou"
@@ -108,7 +108,6 @@
       "area": "Livadia",
       "median_asking_price_eur_per_sqm": 4208,
       "sale_listings": 347,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/livadia"
@@ -119,9 +118,8 @@
       "area": "Mackenzie",
       "median_asking_price_eur_per_sqm": 5117,
       "sale_listings": 37,
-      "sample_size": null,
       "price_basis": "asking",
-      "reliability": "medium",
+      "reliability": "low",
       "url": "https://estateradar.cy/en/areas/mackenzie"
     },
     {
@@ -130,9 +128,8 @@
       "area": "Oroklini",
       "median_asking_price_eur_per_sqm": 4835,
       "sale_listings": 36,
-      "sample_size": null,
       "price_basis": "asking",
-      "reliability": "medium",
+      "reliability": "low",
       "url": "https://estateradar.cy/en/areas/oroklini"
     },
     {
@@ -141,7 +138,6 @@
       "area": "Agios Athanasios",
       "median_asking_price_eur_per_sqm": 5921,
       "sale_listings": 530,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/agios-athanasios"
@@ -152,7 +148,6 @@
       "area": "Agios Tychonas",
       "median_asking_price_eur_per_sqm": 7670,
       "sale_listings": 152,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/agios-tychonas"
@@ -163,7 +158,6 @@
       "area": "Germasogeia",
       "median_asking_price_eur_per_sqm": 6565,
       "sale_listings": 625,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/germasogeia"
@@ -174,9 +168,8 @@
       "area": "Kato Polemidia",
       "median_asking_price_eur_per_sqm": 4596,
       "sale_listings": 240,
-      "sample_size": null,
       "price_basis": "asking",
-      "reliability": "medium",
+      "reliability": "low",
       "url": "https://estateradar.cy/en/areas/kato-polemidia"
     },
     {
@@ -185,7 +178,6 @@
       "area": "Mesa Geitonia",
       "median_asking_price_eur_per_sqm": 6262,
       "sale_listings": 83,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/mesa-geitonia"
@@ -196,9 +188,8 @@
       "area": "Mouttagiaka",
       "median_asking_price_eur_per_sqm": 7765,
       "sale_listings": 48,
-      "sample_size": null,
       "price_basis": "asking",
-      "reliability": "medium",
+      "reliability": "low",
       "url": "https://estateradar.cy/en/areas/mouttagiaka"
     },
     {
@@ -207,9 +198,8 @@
       "area": "Parekklisia",
       "median_asking_price_eur_per_sqm": 4000,
       "sale_listings": 31,
-      "sample_size": null,
       "price_basis": "asking",
-      "reliability": "medium",
+      "reliability": "low",
       "url": "https://estateradar.cy/en/areas/parekklisia"
     },
     {
@@ -218,7 +208,6 @@
       "area": "Ypsonas",
       "median_asking_price_eur_per_sqm": 3632,
       "sale_listings": 116,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/ypsonas"
@@ -229,7 +218,6 @@
       "area": "Zakaki",
       "median_asking_price_eur_per_sqm": 5467,
       "sale_listings": 176,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/zakaki"
@@ -240,7 +228,6 @@
       "area": "Chloraka",
       "median_asking_price_eur_per_sqm": 5179,
       "sale_listings": 161,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/chloraka"
@@ -251,7 +238,6 @@
       "area": "Coral Bay",
       "median_asking_price_eur_per_sqm": 4982,
       "sale_listings": 61,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/coral-bay"
@@ -262,7 +248,6 @@
       "area": "Geroskipou",
       "median_asking_price_eur_per_sqm": 5000,
       "sale_listings": 377,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/geroskipou"
@@ -273,7 +258,6 @@
       "area": "Kissonerga",
       "median_asking_price_eur_per_sqm": 3806,
       "sale_listings": 72,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/kissonerga"
@@ -284,7 +268,6 @@
       "area": "Peyia",
       "median_asking_price_eur_per_sqm": 5556,
       "sale_listings": 180,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/peyia"
@@ -295,7 +278,6 @@
       "area": "Universal",
       "median_asking_price_eur_per_sqm": 5103,
       "sale_listings": 57,
-      "sample_size": null,
       "price_basis": "asking",
       "reliability": "medium",
       "url": "https://estateradar.cy/en/areas/paphos-universal"

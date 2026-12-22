@@ -4,7 +4,7 @@ type: dataset
 title: "EstateRadar Cyprus Open Data"
 abstract: "Aggregated asking-price and asking-rent statistics of the Cyprus property market, with sample sizes, method and limitations."
 authors:
-  - name: "EstateRadar"
+  - name: "EstateRadar by Synrea"
     website: "https://estateradar.cy"
 version: 0.1.0
 license: CC-BY-4.0

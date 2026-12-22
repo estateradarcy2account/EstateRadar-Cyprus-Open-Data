@@ -33,6 +33,10 @@ Method `market-report-v1`. Every property counts once. The most extreme 1% of pr
 
 Method `er-area-asking-price-sqm@1`. The asking price of each home is divided by its internal area. The figure is the median of the area, rounded to a whole euro. An area needs at least 8 such homes in at least two developments.
 
+All homes except land are counted. The area guides on the site state a median of apartments and villas only, so the two can differ. In Ayia Napa this file gives €11,465 and the guide €9,892: a few dozen homes, of very different kinds, stand behind both.
+
+If one development supplies 40% or more of the catalogue homes of an area, the row is marked low.
+
 Areas follow the EstateRadar area guides. They are not official administrative boundaries.
 
 ## Asking rents

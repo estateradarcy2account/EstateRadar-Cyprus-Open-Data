@@ -5,6 +5,7 @@ Monthly like-for-like index of asking prices of off-plan and under-construction 
 | | |
 |---|---|
 | Canonical page | https://estateradar.cy/en/market-reports/new-build-price-index |
+| Analysis | [EstateRadar by Synrea](https://estateradar.cy) |
 | Source | Asking prices of new-build listings recorded daily by EstateRadar in 2026, published only as aggregates. |
 | Updated | 2026-12-16 |
 | Observation period | 2026-09 to 2026-11 |
@@ -56,3 +57,5 @@ Groups are city x property type x bedrooms x construction stage. A group needs a
 | city | Paphos | median_price_per_sqm | 2026-09 | 100 |  | 9 | 327 | 0 | 2026-09 | low |
 | city | Paphos | median_price_per_sqm | 2026-10 | 99.7 | -0.3 | 9 | 328 | 0 | 2026-09 | low |
 | city | Paphos | median_price_per_sqm | 2026-11 | 98.2 | -1.5 | 9 | 333 | 0 | 2026-09 | low |
+
+Source: EstateRadar by Synrea, https://estateradar.cy, CC BY 4.0

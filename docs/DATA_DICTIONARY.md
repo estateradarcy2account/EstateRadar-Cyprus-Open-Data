@@ -32,7 +32,6 @@ File: `data/cyprus-area-asking-prices/cyprus-area-asking-prices.csv`. One row pe
 | `area` | string | no | Area as named on EstateRadar; not an official administrative boundary |
 | `median_asking_price_eur_per_sqm` | number | no | Median asking price, euro per square metre of internal area |
 | `sale_listings` | integer | no | Homes for sale in the area on that date |
-| `sample_size` | integer | yes | Homes with both price and area, used for the median. Empty means not recorded; it is at least 8 and at most sale_listings |
 | `price_basis` | string | no | Always asking |
 | `reliability` | string | no | low, medium or high; see the methodology |
 | `url` | string | no | EstateRadar page of the area |
@@ -48,7 +47,6 @@ File: `data/cyprus-area-asking-rents/cyprus-area-asking-rents.csv`. One row per 
 | `area` | string | no | Area as named on EstateRadar; not an official administrative boundary |
 | `median_asking_rent_eur_per_sqm_month` | number | no | Median asking rent, euro per square metre of internal area per month |
 | `rent_listings` | integer | no | Rental listings in the area on that date |
-| `sample_size` | integer | yes | Listings with both rent and area, used for the median. Empty means not recorded; it is at least 8 and at most rent_listings |
 | `price_basis` | string | no | Always asking |
 | `reliability` | string | no | low, medium or high; see the methodology |
 | `url` | string | no | EstateRadar page of the area |

@@ -13,7 +13,12 @@
   ],
   "contributors": [
     {
-      "title": "EstateRadar",
+      "title": "EstateRadar by Synrea",
+      "path": "https://estateradar.cy",
+      "role": "author"
+    },
+    {
+      "title": "EstateRadar by Synrea",
       "path": "https://estateradar.cy",
       "role": "publisher"
     }
@@ -60,7 +65,10 @@
         "reliability": "medium",
         "reliability_reason": "Large sample, but one date and mostly new-build homes.",
         "source": "Homes for sale shown on EstateRadar: a third-party catalogue of new-build homes and EstateRadar's own listings base, published only as aggregates.",
-        "publisher": "EstateRadar",
+        "author": "EstateRadar by Synrea",
+        "publisher": "EstateRadar by Synrea",
+        "publisher_url": "https://estateradar.cy",
+        "attribution": "Source: EstateRadar by Synrea, https://estateradar.cy, CC BY 4.0",
         "canonical_url": "https://estateradar.cy/en/market-reports",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "method": "market-report-v1",
@@ -237,20 +245,24 @@
         },
         "price_basis": "asking",
         "reliability": "medium",
-        "reliability_reason": "One date, mostly new-build homes; areas with fewer than 20 listings are marked low.",
+        "reliability_reason": "One date, mostly new-build homes; areas with fewer than 20 listings, or where one development dominates, are marked low.",
         "source": "Homes for sale shown on EstateRadar: a third-party catalogue of new-build homes and EstateRadar's own listings base, published only as aggregates.",
-        "publisher": "EstateRadar",
+        "author": "EstateRadar by Synrea",
+        "publisher": "EstateRadar by Synrea",
+        "publisher_url": "https://estateradar.cy",
+        "attribution": "Source: EstateRadar by Synrea, https://estateradar.cy, CC BY 4.0",
         "canonical_url": "https://estateradar.cy/en/areas",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "method": "er-area-asking-price-sqm@1",
         "method_url": "https://github.com/estateradarcy2account/EstateRadar-Cyprus-Open-Data/blob/main/docs/METHODOLOGY.md#asking-prices-by-area",
-        "methodology": "Asking price divided by internal area for every home for sale with both figures, then the median per area, rounded to a whole euro. Land is excluded. An area needs at least 8 such homes in at least two developments. Reliability is medium from 20 homes, otherwise low.",
+        "methodology": "Asking price divided by internal area for every home for sale with both figures, then the median per area, rounded to a whole euro. Land is excluded. An area needs at least 8 such homes in at least two developments. Reliability is medium from 20 homes if no development supplies 40% or more of them, otherwise low.",
         "limitations": [
           "Asking prices of listed homes, not transaction prices and not valuations.",
           "New-build homes are over-represented: the figures do not describe the whole Cyprus market or the resale market.",
           "New-build asking prices are generally quoted without VAT, so the amount a buyer pays can be higher.",
           "Calculated on 2026-12-16; the new-build catalogue behind most of the rows is dated 2026-12-07.",
-          "In a small area one large development can set the median.",
+          "In Mackenzie, Oroklini, Kato Polemidia, Mouttagiaka, Parekklisia one development supplies 40% or more of the catalogue homes and can set the median, so these rows are marked low.",
+          "All homes except land are counted. The area guides on EstateRadar state a median of apartments and villas only, so the two figures can differ, most of all in areas with few homes.",
           "Areas missing from the file have too few listings. Their price is unknown, not zero."
         ]
       },
@@ -295,11 +307,6 @@
             "constraints": {
               "required": true
             }
-          },
-          {
-            "name": "sample_size",
-            "type": "integer",
-            "description": "Homes with both price and area, used for the median. Empty means not recorded; it is at least 8 and at most sale_listings"
           },
           {
             "name": "price_basis",
@@ -389,7 +396,10 @@
         "reliability": "low",
         "reliability_reason": "Most areas have fewer than 20 rental listings.",
         "source": "Long-term rental listings in EstateRadar's own listings base, published only as aggregates.",
-        "publisher": "EstateRadar",
+        "author": "EstateRadar by Synrea",
+        "publisher": "EstateRadar by Synrea",
+        "publisher_url": "https://estateradar.cy",
+        "attribution": "Source: EstateRadar by Synrea, https://estateradar.cy, CC BY 4.0",
         "canonical_url": "https://estateradar.cy/en/radar",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "method": "er-area-asking-rent-sqm@1",
@@ -444,11 +454,6 @@
             "constraints": {
               "required": true
             }
-          },
-          {
-            "name": "sample_size",
-            "type": "integer",
-            "description": "Listings with both rent and area, used for the median. Empty means not recorded; it is at least 8 and at most rent_listings"
           },
           {
             "name": "price_basis",
@@ -532,7 +537,10 @@
         "reliability": "low",
         "reliability_reason": "Three months only, and many listings kept the price they were first uploaded with.",
         "source": "Asking prices of new-build listings recorded daily by EstateRadar in 2026, published only as aggregates.",
-        "publisher": "EstateRadar",
+        "author": "EstateRadar by Synrea",
+        "publisher": "EstateRadar by Synrea",
+        "publisher_url": "https://estateradar.cy",
+        "attribution": "Source: EstateRadar by Synrea, https://estateradar.cy, CC BY 4.0",
         "canonical_url": "https://estateradar.cy/en/market-reports/new-build-price-index",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "method": "er-newbuild-asking-index@1",

@@ -5,6 +5,7 @@ Median asking prices and prices per square metre of homes for sale in Cyprus by 
 | | |
 |---|---|
 | Canonical page | https://estateradar.cy/en/market-reports |
+| Analysis | [EstateRadar by Synrea](https://estateradar.cy) |
 | Source | Homes for sale shown on EstateRadar: a third-party catalogue of new-build homes and EstateRadar's own listings base, published only as aggregates. |
 | Updated | 2026-12-16 |
 | Observation period | 2026-12-07 to 2026-12-16 |
@@ -56,3 +57,5 @@ Every property counts once. The most extreme 1% of prices at each end is limited
 | 2026-12-16 | budget_band | 350to500 |  |  |  |  | 1516 |  | 0.2388 | medium |
 | 2026-12-16 | budget_band | 500to1m |  |  |  |  | 1674 |  | 0.2637 | medium |
 | 2026-12-16 | budget_band | gte1m |  |  |  |  | 902 |  | 0.1421 | medium |
+
+Source: EstateRadar by Synrea, https://estateradar.cy, CC BY 4.0

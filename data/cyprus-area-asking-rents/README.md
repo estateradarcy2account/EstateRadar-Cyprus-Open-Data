@@ -5,6 +5,7 @@ Median monthly asking rent per square metre of long-term rental homes listed on 
 | | |
 |---|---|
 | Canonical page | https://estateradar.cy/en/radar |
+| Analysis | [EstateRadar by Synrea](https://estateradar.cy) |
 | Source | Long-term rental listings in EstateRadar's own listings base, published only as aggregates. |
 | Updated | 2026-12-16 |
 | Observation period | 2026-12-16 |
@@ -30,15 +31,17 @@ Rent divided by internal area for every long-term rental with both figures, then
 
 ## Data
 
-| as_of | city | area | median_asking_rent_eur_per_sqm_month | rent_listings | sample_size | reliability |
-|---|---|---|---|---|---|---|
-| 2026-12-16 | Limassol | Agios Athanasios | 19 | 24 |  | medium |
-| 2026-12-16 | Limassol | Agios Tychonas | 26 | 10 |  | low |
-| 2026-12-16 | Limassol | Germasogeia | 21 | 60 |  | medium |
-| 2026-12-16 | Limassol | Kato Polemidia | 13 | 9 |  | low |
-| 2026-12-16 | Limassol | Mesa Geitonia | 17 | 11 |  | low |
-| 2026-12-16 | Limassol | Mouttagiaka | 22 | 9 |  | low |
-| 2026-12-16 | Limassol | Parekklisia | 24 | 13 |  | low |
-| 2026-12-16 | Paphos | Chloraka | 25 | 11 |  | low |
-| 2026-12-16 | Paphos | Kato Paphos | 23 | 11 |  | low |
-| 2026-12-16 | Paphos | Universal | 27 | 8 |  | low |
+| as_of | city | area | median_asking_rent_eur_per_sqm_month | rent_listings | reliability |
+|---|---|---|---|---|---|
+| 2026-12-16 | Limassol | Agios Athanasios | 19 | 24 | medium |
+| 2026-12-16 | Limassol | Agios Tychonas | 26 | 10 | low |
+| 2026-12-16 | Limassol | Germasogeia | 21 | 60 | medium |
+| 2026-12-16 | Limassol | Kato Polemidia | 13 | 9 | low |
+| 2026-12-16 | Limassol | Mesa Geitonia | 17 | 11 | low |
+| 2026-12-16 | Limassol | Mouttagiaka | 22 | 9 | low |
+| 2026-12-16 | Limassol | Parekklisia | 24 | 13 | low |
+| 2026-12-16 | Paphos | Chloraka | 25 | 11 | low |
+| 2026-12-16 | Paphos | Kato Paphos | 23 | 11 | low |
+| 2026-12-16 | Paphos | Universal | 27 | 8 | low |
+
+Source: EstateRadar by Synrea, https://estateradar.cy, CC BY 4.0

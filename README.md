@@ -1,6 +1,6 @@
 # EstateRadar Cyprus Open Data
 
-Aggregated statistics of **asking prices and asking rents** on the Cyprus property market, with sample sizes, method and limitations. Published by [EstateRadar](https://estateradar.cy/en).
+Aggregated statistics of **asking prices and asking rents** on the Cyprus property market, with sample sizes, method and limitations. Analysis and publication: [EstateRadar by Synrea](https://estateradar.cy/en).
 
 [Русская версия](README.ru.md)
 
@@ -33,6 +33,8 @@ prices = pd.read_csv("data/cyprus-asking-prices/cyprus-asking-prices.csv")
 print(prices.query("section == 'city'")[["segment", "median_asking_price_eur", "median_asking_price_eur_per_sqm", "homes"]])
 ```
 
+**Updates:** at most once a month, by hand, and only when the source data changed. Every update is a new version in the [changelog](CHANGELOG.md).
+
 An empty cell means **unknown or not applicable**. It never means zero.
 
 ## Documentation
@@ -45,9 +47,11 @@ An empty cell means **unknown or not applicable**. It never means zero.
 
 ## Licence
 
-Data and documentation: [CC BY 4.0](LICENSE). You may use them for any purpose, commercial included, if you credit EstateRadar, link to the source and say what you changed. Scripts: [MIT](LICENSE-CODE).
+Data and documentation: [CC BY 4.0](LICENSE). You may use them for any purpose, commercial included, if you credit **EstateRadar by Synrea**, link to [estateradar.cy](https://estateradar.cy) and say what you changed. Scripts: [MIT](LICENSE-CODE).
 
-The licence covers the aggregates in this repository. It does not cover individual listings, source catalogues, photos, texts or the EstateRadar name and logo.
+> Source: EstateRadar by Synrea, https://estateradar.cy, CC BY 4.0
+
+The licence covers the aggregates in this repository. It does not cover individual listings, source catalogues, photos, texts or the EstateRadar and Synrea names and logos.
 
 ## Corrections
 

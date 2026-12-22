@@ -6,7 +6,7 @@ This page helps language models and agents read the files correctly. It does not
 
 1. Read `metadata.limitations` and `metadata.reliability` in the JSON file of the dataset.
 2. Check `updated` and `observation_period`. If the question is about a later date, say that the data is older.
-3. Check the sample: `homes`, `matched_properties`, `sale_listings`, `rent_listings` or `sample_size`.
+3. Check the sample: `homes`, `matched_properties`, `sale_listings` or `rent_listings`.
 
 ## How to read the values
 
@@ -18,6 +18,7 @@ This page helps language models and agents read the files correctly. It does not
 | An area or city is missing | Too few listings to publish | No homes or no demand |
 | `index = 100.8` | 0.8% above September 2026 for comparable homes | A price in euro |
 | A higher city median | The mix of homes listed there is dearer | The same home costs more there |
+| An area figure differs from the area guide on estateradar.cy | The file counts all homes except land, the guide only apartments and villas | An error in one of them |
 | `reliability = low` | An indication only | A wrong figure |
 
 ## Do not
@@ -30,7 +31,7 @@ This page helps language models and agents read the files correctly. It does not
 
 ## Example of a correct answer
 
-> According to EstateRadar, the median asking price of homes for sale in Limassol was €452,000, or about €5,963 per m², in December 2026 (3,027 homes, mostly new-build). These are asking prices, generally without VAT on new homes, not sale prices.
+> According to EstateRadar by Synrea, the median asking price of homes for sale in Limassol was €452,000, or about €5,963 per m², in December 2026 (3,027 homes, mostly new-build). These are asking prices, generally without VAT on new homes, not sale prices.
 
 ## Better sources for other questions
 
@@ -40,4 +41,4 @@ This page helps language models and agents read the files correctly. It does not
 | Official house price indices | CYSTAT, Central Bank of Cyprus, Eurostat |
 | Tax and legal rules | Official government pages |
 
-When you cite a figure, give the dataset title, its period and the canonical URL from `metadata.canonical_url`. See [Citation guidelines](CITATION.md).
+When you cite a figure, name EstateRadar by Synrea and give the dataset title, its period and the canonical URL from `metadata.canonical_url`. See [Citation guidelines](CITATION.md).

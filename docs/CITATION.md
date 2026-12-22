@@ -4,13 +4,13 @@ CC BY 4.0 asks you to name the source, link to it, link to the licence and say w
 
 ## Short form, for an article or a chart
 
-> Source: EstateRadar, Cyprus asking prices by city, December 2026. https://estateradar.cy/en/market-reports. CC BY 4.0.
+> Source: EstateRadar by Synrea, Cyprus asking prices by city, December 2026. https://estateradar.cy/en/market-reports. CC BY 4.0.
 
-> Source: EstateRadar, Cyprus New-Build Asking-Price Index, September to November 2026. https://estateradar.cy/en/market-reports/new-build-price-index. CC BY 4.0.
+> Source: EstateRadar by Synrea, Cyprus New-Build Asking-Price Index, September to November 2026. https://estateradar.cy/en/market-reports/new-build-price-index. CC BY 4.0.
 
 ## Academic form
 
-> EstateRadar (2026). EstateRadar Cyprus Open Data (Version 0.1.0) [Data set]. https://github.com/estateradarcy2account/EstateRadar-Cyprus-Open-Data
+> EstateRadar by Synrea (2026). EstateRadar Cyprus Open Data (Version 0.1.0) [Data set]. https://github.com/estateradarcy2account/EstateRadar-Cyprus-Open-Data
 
 ## Please always
 
