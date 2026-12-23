@@ -14,7 +14,7 @@ File: `data/cyprus-asking-prices/cyprus-asking-prices.csv`. One row per `as_of`,
 | `median_asking_price_eur` | number | yes | Median asking price, euro. Empty in price bands |
 | `p25_asking_price_eur` | number | yes | 25th percentile of asking prices, euro. Empty in price bands |
 | `p75_asking_price_eur` | number | yes | 75th percentile of asking prices, euro. Empty in price bands |
-| `median_asking_price_eur_per_sqm` | number | yes | Median asking price per square metre of internal area, euro. Empty in price bands |
+| `median_asking_price_eur_per_sqm` | number | yes | Median asking price per square metre of internal area, euro. Empty in price bands and where one development would decide the figure. Empty is not zero |
 | `homes` | integer | no | Distinct properties in the group; outside the property type and bedroom rows this includes commercial premises |
 | `homes_with_area` | integer | yes | Properties that also state an internal area. Empty in price bands |
 | `share_of_homes` | number | yes | Share of all properties, 0 to 1. Only in price bands |

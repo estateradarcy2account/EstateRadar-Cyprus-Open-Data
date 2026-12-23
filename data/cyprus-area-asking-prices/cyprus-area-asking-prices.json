@@ -4,39 +4,33 @@
     "title": "Cyprus Asking Prices per Square Metre by Area",
     "description": "Median asking price per square metre of homes for sale on EstateRadar, by area.",
     "status": "active",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "observation_period": {
       "from": "2026-12-07",
-      "to": "2026-12-22"
+      "to": "2026-12-23"
     },
     "observations_from": "2026-12-07",
     "geography": [
-      "Ayia Napa, Famagusta",
       "Paralimni, Famagusta",
       "Protaras, Famagusta",
       "Aradippou, Larnaca",
       "Livadia, Larnaca",
-      "Mackenzie, Larnaca",
-      "Oroklini, Larnaca",
       "Agios Athanasios, Limassol",
       "Agios Tychonas, Limassol",
       "Germasogeia, Limassol",
-      "Kato Polemidia, Limassol",
       "Mesa Geitonia, Limassol",
       "Mouttagiaka, Limassol",
-      "Parekklisia, Limassol",
       "Ypsonas, Limassol",
       "Zakaki, Limassol",
       "Chloraka, Paphos",
       "Coral Bay, Paphos",
       "Geroskipou, Paphos",
-      "Kissonerga, Paphos",
       "Peyia, Paphos",
       "Universal, Paphos"
     ],
     "sample_size": {
       "unit": "homes behind the medians of the published areas",
-      "value": 3119
+      "value": 2716
     },
     "price_basis": "asking",
     "reliability": "medium",
@@ -50,31 +44,20 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "method": "er-area-asking-price-sqm@1",
     "method_url": "https://github.com/estateradarcy2account/EstateRadar-Cyprus-Open-Data/blob/main/docs/METHODOLOGY.md#asking-prices-by-area",
-    "methodology": "Asking price divided by internal area for every home for sale with both figures, then the median per area, rounded to a whole euro. Land, commercial premises and listings without a stated type are excluded. An area needs at least 8 such homes in at least two developments. Reliability is medium from 20 homes if no development supplies 40% or more of them, otherwise low.",
+    "methodology": "Asking price divided by internal area for every home for sale with both figures, then the median per area, rounded to a whole euro. Land, commercial premises and listings without a stated type are excluded. An area needs at least 8 such homes in at least two developments. No figure is given when more than 50% of them are in one development, or when leaving out any one development moves the median by more than 25%. Reliability is medium from 20 homes if no development supplies 40% or more of them, otherwise low.",
     "limitations": [
       "Asking prices of listed homes, not transaction prices and not valuations.",
       "New-build homes are over-represented: the figures do not describe the whole Cyprus market or the resale market.",
       "New-build asking prices are generally quoted without VAT, so the amount a buyer pays can be higher.",
-      "Calculated on 2026-12-22; the new-build catalogue behind most of the rows is dated 2026-12-07.",
-      "In Kato Polemidia, Mackenzie, Oroklini, Parekklisia, Universal, Zakaki one development supplies 40% or more of the homes and can set the median, so these rows are marked low.",
+      "Calculated on 2026-12-23; the new-build catalogue behind most of the rows is dated 2026-12-07.",
+      "In Universal, Zakaki one development supplies 40% or more of the homes and can set the median, so these rows are marked low.",
       "Homes only: land, commercial premises and listings without a stated type are left out. The area guides on EstateRadar state a median of apartments and villas from the new-build catalogue only, so the two figures can differ, most of all in areas with few homes.",
-      "Areas missing from the file have too few listings. Their price is unknown, not zero."
+      "Areas missing from the file have too few listings, or one development would decide the figure. Their price is unknown, not zero."
     ]
   },
   "data": [
     {
-      "as_of": "2026-12-22",
-      "city": "Famagusta",
-      "area": "Ayia Napa",
-      "median_asking_price_eur_per_sqm": 11465,
-      "sale_listings": 51,
-      "sample_size": 51,
-      "price_basis": "asking",
-      "reliability": "medium",
-      "url": "https://estateradar.cy/en/areas/ayia-napa"
-    },
-    {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Famagusta",
       "area": "Paralimni",
       "median_asking_price_eur_per_sqm": 4167,
@@ -85,7 +68,7 @@
       "url": "https://estateradar.cy/en/areas/paralimni"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Famagusta",
       "area": "Protaras",
       "median_asking_price_eur_per_sqm": 4972,
@@ -96,7 +79,7 @@
       "url": "https://estateradar.cy/en/areas/protaras"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Larnaca",
       "area": "Aradippou",
       "median_asking_price_eur_per_sqm": 3119,
@@ -107,7 +90,7 @@
       "url": "https://estateradar.cy/en/areas/aradippou"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Larnaca",
       "area": "Livadia",
       "median_asking_price_eur_per_sqm": 3963,
@@ -118,29 +101,7 @@
       "url": "https://estateradar.cy/en/areas/livadia"
     },
     {
-      "as_of": "2026-12-22",
-      "city": "Larnaca",
-      "area": "Mackenzie",
-      "median_asking_price_eur_per_sqm": 5117,
-      "sale_listings": 37,
-      "sample_size": 28,
-      "price_basis": "asking",
-      "reliability": "low",
-      "url": "https://estateradar.cy/en/areas/mackenzie"
-    },
-    {
-      "as_of": "2026-12-22",
-      "city": "Larnaca",
-      "area": "Oroklini",
-      "median_asking_price_eur_per_sqm": 4835,
-      "sale_listings": 36,
-      "sample_size": 25,
-      "price_basis": "asking",
-      "reliability": "low",
-      "url": "https://estateradar.cy/en/areas/oroklini"
-    },
-    {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Limassol",
       "area": "Agios Athanasios",
       "median_asking_price_eur_per_sqm": 5930,
@@ -151,7 +112,7 @@
       "url": "https://estateradar.cy/en/areas/agios-athanasios"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Limassol",
       "area": "Agios Tychonas",
       "median_asking_price_eur_per_sqm": 7670,
@@ -162,7 +123,7 @@
       "url": "https://estateradar.cy/en/areas/agios-tychonas"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Limassol",
       "area": "Germasogeia",
       "median_asking_price_eur_per_sqm": 6575,
@@ -173,18 +134,7 @@
       "url": "https://estateradar.cy/en/areas/germasogeia"
     },
     {
-      "as_of": "2026-12-22",
-      "city": "Limassol",
-      "area": "Kato Polemidia",
-      "median_asking_price_eur_per_sqm": 4596,
-      "sale_listings": 238,
-      "sample_size": 202,
-      "price_basis": "asking",
-      "reliability": "low",
-      "url": "https://estateradar.cy/en/areas/kato-polemidia"
-    },
-    {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Limassol",
       "area": "Mesa Geitonia",
       "median_asking_price_eur_per_sqm": 5938,
@@ -195,7 +145,7 @@
       "url": "https://estateradar.cy/en/areas/mesa-geitonia"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Limassol",
       "area": "Mouttagiaka",
       "median_asking_price_eur_per_sqm": 7765,
@@ -206,18 +156,7 @@
       "url": "https://estateradar.cy/en/areas/mouttagiaka"
     },
     {
-      "as_of": "2026-12-22",
-      "city": "Limassol",
-      "area": "Parekklisia",
-      "median_asking_price_eur_per_sqm": 4000,
-      "sale_listings": 30,
-      "sample_size": 25,
-      "price_basis": "asking",
-      "reliability": "low",
-      "url": "https://estateradar.cy/en/areas/parekklisia"
-    },
-    {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Limassol",
       "area": "Ypsonas",
       "median_asking_price_eur_per_sqm": 3653,
@@ -228,7 +167,7 @@
       "url": "https://estateradar.cy/en/areas/ypsonas"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Limassol",
       "area": "Zakaki",
       "median_asking_price_eur_per_sqm": 5467,
@@ -239,7 +178,7 @@
       "url": "https://estateradar.cy/en/areas/zakaki"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Paphos",
       "area": "Chloraka",
       "median_asking_price_eur_per_sqm": 5179,
@@ -250,7 +189,7 @@
       "url": "https://estateradar.cy/en/areas/chloraka"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Paphos",
       "area": "Coral Bay",
       "median_asking_price_eur_per_sqm": 4982,
@@ -261,7 +200,7 @@
       "url": "https://estateradar.cy/en/areas/coral-bay"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Paphos",
       "area": "Geroskipou",
       "median_asking_price_eur_per_sqm": 5100,
@@ -272,18 +211,7 @@
       "url": "https://estateradar.cy/en/areas/geroskipou"
     },
     {
-      "as_of": "2026-12-22",
-      "city": "Paphos",
-      "area": "Kissonerga",
-      "median_asking_price_eur_per_sqm": 3806,
-      "sale_listings": 72,
-      "sample_size": 72,
-      "price_basis": "asking",
-      "reliability": "medium",
-      "url": "https://estateradar.cy/en/areas/kissonerga"
-    },
-    {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Paphos",
       "area": "Peyia",
       "median_asking_price_eur_per_sqm": 5556,
@@ -294,7 +222,7 @@
       "url": "https://estateradar.cy/en/areas/peyia"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Paphos",
       "area": "Universal",
       "median_asking_price_eur_per_sqm": 5394,

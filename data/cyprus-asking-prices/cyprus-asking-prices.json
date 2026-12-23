@@ -4,10 +4,10 @@
     "title": "Cyprus Asking Prices by City, Property Type and Construction Stage",
     "description": "Median asking prices and prices per square metre of homes for sale in Cyprus by city, type, construction stage and apartment bedrooms, with the distribution by price band.",
     "status": "active",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "observation_period": {
       "from": "2026-12-07",
-      "to": "2026-12-22"
+      "to": "2026-12-23"
     },
     "observations_from": "2026-12-07",
     "geography": [
@@ -34,12 +34,12 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "method": "market-report-v1",
     "method_url": "https://estateradar.cy/en/market-reports#methodology",
-    "methodology": "Every property counts once. The most extreme 1% of prices at each end is limited before the median is taken. A row needs at least 20 properties. Price per square metre uses internal area and excludes land.",
+    "methodology": "Every property counts once. The most extreme 1% of prices at each end is limited before the median is taken. A row needs at least 20 properties. A figure that one development decides is left out: more than 50% of the properties, or a move of the median of more than 25% without it. Price per square metre uses internal area and excludes land.",
     "limitations": [
       "Asking prices of listed homes, not transaction prices and not valuations.",
       "New-build homes are over-represented: the figures do not describe the whole Cyprus market or the resale market.",
       "New-build asking prices are generally quoted without VAT, so the amount a buyer pays can be higher.",
-      "Calculated on 2026-12-22; the new-build catalogue behind most of the rows is dated 2026-12-07.",
+      "Calculated on 2026-12-23; the new-build catalogue behind most of the rows is dated 2026-12-07.",
       "City medians mix very different districts and property types. Do not read a difference between cities as a difference for the same home.",
       "Country, city and stage rows also count commercial premises (206 in total). For homes only, read the property type rows or the dataset by area.",
       "The commercial row mixes offices, shops and other premises, so it is marked low."
@@ -47,7 +47,7 @@
   },
   "data": [
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "overall",
       "segment": "Cyprus",
       "median_asking_price_eur": 435000,
@@ -61,7 +61,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "city",
       "segment": "Limassol",
       "median_asking_price_eur": 452000,
@@ -75,7 +75,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "city",
       "segment": "Paphos",
       "median_asking_price_eur": 475000,
@@ -89,7 +89,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "city",
       "segment": "Larnaca",
       "median_asking_price_eur": 300000,
@@ -103,7 +103,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "city",
       "segment": "Nicosia",
       "median_asking_price_eur": 235000,
@@ -117,7 +117,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "city",
       "segment": "Famagusta",
       "median_asking_price_eur": 613000,
@@ -131,7 +131,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "property_type",
       "segment": "apartment",
       "median_asking_price_eur": 371700,
@@ -145,7 +145,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "property_type",
       "segment": "villa",
       "median_asking_price_eur": 829350,
@@ -159,7 +159,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "property_type",
       "segment": "penthouse",
       "median_asking_price_eur": 559500,
@@ -173,7 +173,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "property_type",
       "segment": "commercial",
       "median_asking_price_eur": 610252.5,
@@ -187,13 +187,13 @@
       "reliability": "low"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "property_type",
       "segment": "townhouse",
       "median_asking_price_eur": 417000,
       "p25_asking_price_eur": 343625,
       "p75_asking_price_eur": 502500,
-      "median_asking_price_eur_per_sqm": 3169.72,
+      "median_asking_price_eur_per_sqm": null,
       "homes": 51,
       "homes_with_area": 51,
       "share_of_homes": null,
@@ -201,7 +201,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "completion_status",
       "segment": "off_plan",
       "median_asking_price_eur": 380000,
@@ -215,7 +215,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "completion_status",
       "segment": "under_construction",
       "median_asking_price_eur": 495000,
@@ -229,7 +229,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "completion_status",
       "segment": "completed",
       "median_asking_price_eur": 625000,
@@ -243,7 +243,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "apartment_bedrooms",
       "segment": "1",
       "median_asking_price_eur": 269700,
@@ -257,7 +257,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "apartment_bedrooms",
       "segment": "2",
       "median_asking_price_eur": 417000,
@@ -271,7 +271,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "apartment_bedrooms",
       "segment": "3",
       "median_asking_price_eur": 638000,
@@ -285,7 +285,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "apartment_bedrooms",
       "segment": "4",
       "median_asking_price_eur": 1625000,
@@ -299,7 +299,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "budget_band",
       "segment": "lt200",
       "median_asking_price_eur": null,
@@ -313,7 +313,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "budget_band",
       "segment": "200to350",
       "median_asking_price_eur": null,
@@ -327,7 +327,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "budget_band",
       "segment": "350to500",
       "median_asking_price_eur": null,
@@ -341,7 +341,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "budget_band",
       "segment": "500to1m",
       "median_asking_price_eur": null,
@@ -355,7 +355,7 @@
       "reliability": "medium"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "section": "budget_band",
       "segment": "gte1m",
       "median_asking_price_eur": null,

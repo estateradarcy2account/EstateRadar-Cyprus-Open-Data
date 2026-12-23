@@ -1,7 +1,7 @@
 {
   "name": "estateradar-cyprus-open-data",
   "title": "EstateRadar Cyprus Open Data",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "homepage": "https://estateradar.cy/en/market-reports",
   "description": "Aggregated asking-price statistics of the Cyprus property market, with sample sizes, method and limitations.",
   "licenses": [
@@ -43,10 +43,10 @@
         "title": "Cyprus Asking Prices by City, Property Type and Construction Stage",
         "description": "Median asking prices and prices per square metre of homes for sale in Cyprus by city, type, construction stage and apartment bedrooms, with the distribution by price band.",
         "status": "active",
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "observation_period": {
           "from": "2026-12-07",
-          "to": "2026-12-22"
+          "to": "2026-12-23"
         },
         "observations_from": "2026-12-07",
         "geography": [
@@ -73,12 +73,12 @@
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "method": "market-report-v1",
         "method_url": "https://estateradar.cy/en/market-reports#methodology",
-        "methodology": "Every property counts once. The most extreme 1% of prices at each end is limited before the median is taken. A row needs at least 20 properties. Price per square metre uses internal area and excludes land.",
+        "methodology": "Every property counts once. The most extreme 1% of prices at each end is limited before the median is taken. A row needs at least 20 properties. A figure that one development decides is left out: more than 50% of the properties, or a move of the median of more than 25% without it. Price per square metre uses internal area and excludes land.",
         "limitations": [
           "Asking prices of listed homes, not transaction prices and not valuations.",
           "New-build homes are over-represented: the figures do not describe the whole Cyprus market or the resale market.",
           "New-build asking prices are generally quoted without VAT, so the amount a buyer pays can be higher.",
-          "Calculated on 2026-12-22; the new-build catalogue behind most of the rows is dated 2026-12-07.",
+          "Calculated on 2026-12-23; the new-build catalogue behind most of the rows is dated 2026-12-07.",
           "City medians mix very different districts and property types. Do not read a difference between cities as a difference for the same home.",
           "Country, city and stage rows also count commercial premises (206 in total). For homes only, read the property type rows or the dataset by area.",
           "The commercial row mixes offices, shops and other premises, so it is marked low."
@@ -136,7 +136,7 @@
           {
             "name": "median_asking_price_eur_per_sqm",
             "type": "number",
-            "description": "Median asking price per square metre of internal area, euro. Empty in price bands"
+            "description": "Median asking price per square metre of internal area, euro. Empty in price bands and where one development would decide the figure. Empty is not zero"
           },
           {
             "name": "homes",
@@ -210,39 +210,33 @@
         "title": "Cyprus Asking Prices per Square Metre by Area",
         "description": "Median asking price per square metre of homes for sale on EstateRadar, by area.",
         "status": "active",
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "observation_period": {
           "from": "2026-12-07",
-          "to": "2026-12-22"
+          "to": "2026-12-23"
         },
         "observations_from": "2026-12-07",
         "geography": [
-          "Ayia Napa, Famagusta",
           "Paralimni, Famagusta",
           "Protaras, Famagusta",
           "Aradippou, Larnaca",
           "Livadia, Larnaca",
-          "Mackenzie, Larnaca",
-          "Oroklini, Larnaca",
           "Agios Athanasios, Limassol",
           "Agios Tychonas, Limassol",
           "Germasogeia, Limassol",
-          "Kato Polemidia, Limassol",
           "Mesa Geitonia, Limassol",
           "Mouttagiaka, Limassol",
-          "Parekklisia, Limassol",
           "Ypsonas, Limassol",
           "Zakaki, Limassol",
           "Chloraka, Paphos",
           "Coral Bay, Paphos",
           "Geroskipou, Paphos",
-          "Kissonerga, Paphos",
           "Peyia, Paphos",
           "Universal, Paphos"
         ],
         "sample_size": {
           "unit": "homes behind the medians of the published areas",
-          "value": 3119
+          "value": 2716
         },
         "price_basis": "asking",
         "reliability": "medium",
@@ -256,15 +250,15 @@
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "method": "er-area-asking-price-sqm@1",
         "method_url": "https://github.com/estateradarcy2account/EstateRadar-Cyprus-Open-Data/blob/main/docs/METHODOLOGY.md#asking-prices-by-area",
-        "methodology": "Asking price divided by internal area for every home for sale with both figures, then the median per area, rounded to a whole euro. Land, commercial premises and listings without a stated type are excluded. An area needs at least 8 such homes in at least two developments. Reliability is medium from 20 homes if no development supplies 40% or more of them, otherwise low.",
+        "methodology": "Asking price divided by internal area for every home for sale with both figures, then the median per area, rounded to a whole euro. Land, commercial premises and listings without a stated type are excluded. An area needs at least 8 such homes in at least two developments. No figure is given when more than 50% of them are in one development, or when leaving out any one development moves the median by more than 25%. Reliability is medium from 20 homes if no development supplies 40% or more of them, otherwise low.",
         "limitations": [
           "Asking prices of listed homes, not transaction prices and not valuations.",
           "New-build homes are over-represented: the figures do not describe the whole Cyprus market or the resale market.",
           "New-build asking prices are generally quoted without VAT, so the amount a buyer pays can be higher.",
-          "Calculated on 2026-12-22; the new-build catalogue behind most of the rows is dated 2026-12-07.",
-          "In Kato Polemidia, Mackenzie, Oroklini, Parekklisia, Universal, Zakaki one development supplies 40% or more of the homes and can set the median, so these rows are marked low.",
+          "Calculated on 2026-12-23; the new-build catalogue behind most of the rows is dated 2026-12-07.",
+          "In Universal, Zakaki one development supplies 40% or more of the homes and can set the median, so these rows are marked low.",
           "Homes only: land, commercial premises and listings without a stated type are left out. The area guides on EstateRadar state a median of apartments and villas from the new-build catalogue only, so the two figures can differ, most of all in areas with few homes.",
-          "Areas missing from the file have too few listings. Their price is unknown, not zero."
+          "Areas missing from the file have too few listings, or one development would decide the figure. Their price is unknown, not zero."
         ]
       },
       "schema": {
@@ -379,12 +373,12 @@
         "title": "Cyprus Asking Rents per Square Metre by Area",
         "description": "Median monthly asking rent per square metre of long-term rental homes listed on EstateRadar, by area.",
         "status": "active",
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "observation_period": {
-          "from": "2026-12-22",
-          "to": "2026-12-22"
+          "from": "2026-12-23",
+          "to": "2026-12-23"
         },
-        "observations_from": "2026-12-22",
+        "observations_from": "2026-12-23",
         "geography": [
           "Agios Athanasios, Limassol",
           "Agios Tychonas, Limassol",

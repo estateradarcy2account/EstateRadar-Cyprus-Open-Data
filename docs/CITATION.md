@@ -10,7 +10,7 @@ CC BY 4.0 asks you to name the source, link to it, link to the licence and say w
 
 ## Academic form
 
-> EstateRadar by Synrea (2026). EstateRadar Cyprus Open Data (Version 0.1.0) [Data set]. https://github.com/estateradarcy2account/EstateRadar-Cyprus-Open-Data
+> EstateRadar by Synrea (2026). EstateRadar Cyprus Open Data (Version 0.1.1) [Data set]. https://github.com/estateradarcy2account/EstateRadar-Cyprus-Open-Data
 
 ## Please always
 

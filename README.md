@@ -10,9 +10,9 @@ Aggregated statistics of **asking prices and asking rents** on the Cyprus proper
 
 | Dataset | Period | Sample | Reliability | Files | Canonical page |
 |---|---|---|---|---|---|
-| [Asking prices by city, type and construction stage](data/cyprus-asking-prices/README.md) | 7 to 22 December 2026 | 6,351 properties | medium | [CSV](data/cyprus-asking-prices/cyprus-asking-prices.csv), [JSON](data/cyprus-asking-prices/cyprus-asking-prices.json) | [Market report](https://estateradar.cy/en/market-reports) |
-| [Asking prices per m² by area](data/cyprus-area-asking-prices/README.md) | 7 to 22 December 2026 | 3,119 homes | medium, 6 of 22 areas low | [CSV](data/cyprus-area-asking-prices/cyprus-area-asking-prices.csv), [JSON](data/cyprus-area-asking-prices/cyprus-area-asking-prices.json) | [Areas](https://estateradar.cy/en/areas) |
-| [Asking rents per m² by area](data/cyprus-area-asking-rents/README.md) | 22 December 2026 | 135 homes | low, Germasogeia medium | [CSV](data/cyprus-area-asking-rents/cyprus-area-asking-rents.csv), [JSON](data/cyprus-area-asking-rents/cyprus-area-asking-rents.json) | [Radar](https://estateradar.cy/en/radar) |
+| [Asking prices by city, type and construction stage](data/cyprus-asking-prices/README.md) | 7 to 23 December 2026 | 6,351 properties | medium | [CSV](data/cyprus-asking-prices/cyprus-asking-prices.csv), [JSON](data/cyprus-asking-prices/cyprus-asking-prices.json) | [Market report](https://estateradar.cy/en/market-reports) |
+| [Asking prices per m² by area](data/cyprus-area-asking-prices/README.md) | 7 to 23 December 2026 | 2,716 homes | medium, 2 of 16 areas low | [CSV](data/cyprus-area-asking-prices/cyprus-area-asking-prices.csv), [JSON](data/cyprus-area-asking-prices/cyprus-area-asking-prices.json) | [Areas](https://estateradar.cy/en/areas) |
+| [Asking rents per m² by area](data/cyprus-area-asking-rents/README.md) | 23 December 2026 | 135 homes | low, Germasogeia medium | [CSV](data/cyprus-area-asking-rents/cyprus-area-asking-rents.csv), [JSON](data/cyprus-area-asking-rents/cyprus-area-asking-rents.json) | [Radar](https://estateradar.cy/en/radar) |
 | [New-build asking-price index](data/cyprus-new-build-price-index/README.md) | September to November 2026, closed | 1,328 homes in November | low | [CSV](data/cyprus-new-build-price-index/cyprus-new-build-price-index.csv), [JSON](data/cyprus-new-build-price-index/cyprus-new-build-price-index.json) | [Price index](https://estateradar.cy/en/market-reports/new-build-price-index) |
 
 [datapackage.json](datapackage.json) describes every file and column in the [Data Package](https://datapackage.org/) format.
@@ -35,7 +35,7 @@ print(prices.query("section == 'city'")[["segment", "median_asking_price_eur", "
 
 **Updates:** at most once a month, by hand, and only when the source data changed. Every update is a new version in the [changelog](CHANGELOG.md).
 
-An empty cell means **unknown or not applicable**. It never means zero.
+An empty cell means **unknown or not applicable**. It never means zero. A figure that one development would decide is left out, see the [methodology](docs/METHODOLOGY.md#one-development-does-not-set-a-figure).
 
 ## Documentation
 

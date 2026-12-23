@@ -4,12 +4,12 @@
     "title": "Cyprus Asking Rents per Square Metre by Area",
     "description": "Median monthly asking rent per square metre of long-term rental homes listed on EstateRadar, by area.",
     "status": "active",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "observation_period": {
-      "from": "2026-12-22",
-      "to": "2026-12-22"
+      "from": "2026-12-23",
+      "to": "2026-12-23"
     },
-    "observations_from": "2026-12-22",
+    "observations_from": "2026-12-23",
     "geography": [
       "Agios Athanasios, Limassol",
       "Agios Tychonas, Limassol",
@@ -47,7 +47,7 @@
   },
   "data": [
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Limassol",
       "area": "Agios Athanasios",
       "median_asking_rent_eur_per_sqm_month": 17,
@@ -58,7 +58,7 @@
       "url": "https://estateradar.cy/en/areas/agios-athanasios"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Limassol",
       "area": "Agios Tychonas",
       "median_asking_rent_eur_per_sqm_month": 26,
@@ -69,7 +69,7 @@
       "url": "https://estateradar.cy/en/areas/agios-tychonas"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Limassol",
       "area": "Germasogeia",
       "median_asking_rent_eur_per_sqm_month": 22,
@@ -80,7 +80,7 @@
       "url": "https://estateradar.cy/en/areas/germasogeia"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Limassol",
       "area": "Kato Polemidia",
       "median_asking_rent_eur_per_sqm_month": 13,
@@ -91,7 +91,7 @@
       "url": "https://estateradar.cy/en/areas/kato-polemidia"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Limassol",
       "area": "Mesa Geitonia",
       "median_asking_rent_eur_per_sqm_month": 17,
@@ -102,7 +102,7 @@
       "url": "https://estateradar.cy/en/areas/mesa-geitonia"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Limassol",
       "area": "Parekklisia",
       "median_asking_rent_eur_per_sqm_month": 24,
@@ -113,7 +113,7 @@
       "url": "https://estateradar.cy/en/areas/parekklisia"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Paphos",
       "area": "Chloraka",
       "median_asking_rent_eur_per_sqm_month": 25,
@@ -124,7 +124,7 @@
       "url": "https://estateradar.cy/en/areas/chloraka"
     },
     {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "city": "Paphos",
       "area": "Universal",
       "median_asking_rent_eur_per_sqm_month": 27,

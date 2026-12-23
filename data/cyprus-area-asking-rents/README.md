@@ -7,8 +7,8 @@ Median monthly asking rent per square metre of long-term rental homes listed on 
 | Canonical page | https://estateradar.cy/en/radar |
 | Analysis | [EstateRadar by Synrea](https://estateradar.cy) |
 | Source | Long-term rental listings in EstateRadar's own listings base, published only as aggregates. |
-| Updated | 2026-12-22 |
-| Observation period | 2026-12-22 |
+| Updated | 2026-12-23 |
+| Observation period | 2026-12-23 |
 | Geography | Agios Athanasios, Limassol; Agios Tychonas, Limassol; Germasogeia, Limassol; Kato Polemidia, Limassol; Mesa Geitonia, Limassol; Parekklisia, Limassol; Chloraka, Paphos; Universal, Paphos |
 | Sample | 135 (homes behind the medians of the published areas) |
 | Price basis | Asking prices. No transaction prices |
@@ -33,13 +33,13 @@ Rent divided by internal area for every home for long-term rent with both figure
 
 | as_of | city | area | median_asking_rent_eur_per_sqm_month | rent_listings | sample_size | reliability |
 |---|---|---|---|---|---|---|
-| 2026-12-22 | Limassol | Agios Athanasios | 17 | 19 | 19 | low |
-| 2026-12-22 | Limassol | Agios Tychonas | 26 | 8 | 8 | low |
-| 2026-12-22 | Limassol | Germasogeia | 22 | 56 | 56 | medium |
-| 2026-12-22 | Limassol | Kato Polemidia | 13 | 9 | 9 | low |
-| 2026-12-22 | Limassol | Mesa Geitonia | 17 | 10 | 10 | low |
-| 2026-12-22 | Limassol | Parekklisia | 24 | 13 | 13 | low |
-| 2026-12-22 | Paphos | Chloraka | 25 | 12 | 12 | low |
-| 2026-12-22 | Paphos | Universal | 27 | 8 | 8 | low |
+| 2026-12-23 | Limassol | Agios Athanasios | 17 | 19 | 19 | low |
+| 2026-12-23 | Limassol | Agios Tychonas | 26 | 8 | 8 | low |
+| 2026-12-23 | Limassol | Germasogeia | 22 | 56 | 56 | medium |
+| 2026-12-23 | Limassol | Kato Polemidia | 13 | 9 | 9 | low |
+| 2026-12-23 | Limassol | Mesa Geitonia | 17 | 10 | 10 | low |
+| 2026-12-23 | Limassol | Parekklisia | 24 | 13 | 13 | low |
+| 2026-12-23 | Paphos | Chloraka | 25 | 12 | 12 | low |
+| 2026-12-23 | Paphos | Universal | 27 | 8 | 8 | low |
 
 Source: EstateRadar by Synrea, https://estateradar.cy, CC BY 4.0

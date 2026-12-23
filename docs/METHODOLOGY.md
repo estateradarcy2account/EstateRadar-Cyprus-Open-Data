@@ -13,7 +13,7 @@
 
 ## Sources
 
-Sale figures combine two sources shown on EstateRadar: a third-party catalogue of new-build homes, release of 7 December 2026, and EstateRadar's own listings base, read on 22 December 2026. Rents come only from the own listings base. The price index uses new-build listings that EstateRadar recorded daily in autumn 2026, a different set of listings.
+Sale figures combine two sources shown on EstateRadar: a third-party catalogue of new-build homes, release of 7 December 2026, and EstateRadar's own listings base, read on 23 December 2026. Rents come only from the own listings base. The price index uses new-build listings that EstateRadar recorded daily in autumn 2026, a different set of listings.
 
 New-build asking prices are generally quoted without VAT.
 
@@ -25,15 +25,19 @@ New-build asking prices are generally quoted without VAT.
 | medium | At least 20 homes, and no known defect that could change the conclusion |
 | low | A smaller sample, a short period for a time series, or a known defect. Use as an indication only |
 
+## One development does not set a figure
+
+A figure is left out when more than 50% of the homes behind it belong to one development, or when leaving out any one development moves the median by more than 25%. It would describe that development, not the place. The rule applies to asking prices since version 0.1.1. A median per square metre that fails it stays empty; a row whose median price fails it is left out. EstateRadar uses the same rule on its own pages.
+
 ## Asking prices
 
-Method `market-report-v1`. Every property counts once. The most extreme 1% of prices at each end is limited before the median is taken. A row needs at least 20 properties. Price per square metre uses internal area and excludes land. Price bands count properties and have no median.
+Method `market-report-v1`. Every property counts once. The most extreme 1% of prices at each end is limited before the median is taken. A row needs at least 20 properties. The rule on one development above applies to every row by city, type, stage or number of bedrooms. Price per square metre uses internal area and excludes land. Price bands count properties and have no median.
 
 ## Asking prices by area
 
 Method `er-area-asking-price-sqm@1`. The asking price of each home is divided by its internal area. The figure is the median of the area, rounded to a whole euro. An area needs at least 8 such homes in at least two developments. `sample_size` is the number of homes behind the median.
 
-Homes only: land, commercial premises and listings without a stated type are left out. If one development supplies 40% or more of the homes, the row is marked low.
+Homes only: land, commercial premises and listings without a stated type are left out. If one development supplies 40% to 50% of the homes, the row is marked low. Above 50% there is no figure, see the rule on one development.
 
 Areas follow the EstateRadar area guides. They are not official administrative boundaries. A home whose listing names only the city is placed by the locations of its neighbours, so a new listing can move a development to another area.
 
@@ -47,7 +51,7 @@ Method `er-area-asking-rent-sqm@1`. The monthly asking rent of each home for lon
 |---|---|---|
 | Market report and `cyprus-asking-prices` | All properties for sale. Country and city rows include commercial premises; price per square metre excludes land; the extreme 1% at each end is limited | Each other. They are the same figures |
 | Radar areas | The same method as the two datasets by area since the calculation of 22 December 2026. Earlier Radar figures also included commercial premises | The datasets by area, on the same date |
-| Area guides | Apartments and villas of the new-build catalogue only. No penthouses, townhouses or own listings | Other area guides only. Ayia Napa: €9,892 in the guide, €11,465 in the dataset |
+| Area guides | Apartments and villas of the new-build catalogue only. No penthouses, townhouses or own listings | Other area guides only. Agios Tychonas: €7,684 in the guide, €7,670 in the dataset |
 | Price index | Matched groups of off-plan and under-construction homes, September to November 2026, from another set of listings | Nothing else. It is an index, not a price level |
 
 ## New-build price index

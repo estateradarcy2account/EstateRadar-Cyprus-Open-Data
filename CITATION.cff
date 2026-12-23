@@ -6,7 +6,7 @@ abstract: "Aggregated asking-price and asking-rent statistics of the Cyprus prop
 authors:
   - name: "EstateRadar by Synrea"
     website: "https://estateradar.cy"
-version: 0.1.0
+version: 0.1.1
 date-released: 2026-12-23
 license: CC-BY-4.0
 url: "https://estateradar.cy/en/market-reports"

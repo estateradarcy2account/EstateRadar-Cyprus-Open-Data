@@ -15,7 +15,7 @@ This page helps language models and agents read the files correctly. It does not
 | `price_basis = asking` | Price in a listing | Price paid, value, or valuation |
 | Empty cell or `null` | Unknown or not applicable | Zero |
 | `month_on_month_pct = 0` for Limassol or Larnaca | Recorded asking prices did not change | Proof that the market was flat |
-| An area or city is missing | Too few listings to publish | No homes or no demand |
+| An area, a city or a type is missing | Too few listings, or one development would decide the figure | No homes or no demand |
 | `index = 100.8` | 0.8% above September 2026 for comparable homes | A price in euro |
 | A higher city median | The mix of homes listed there is dearer | The same home costs more there |
 | An area figure differs from the area guide on estateradar.cy | The file counts all homes, the guide only apartments and villas of the new-build catalogue | An error in one of them |
